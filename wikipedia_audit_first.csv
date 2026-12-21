@@ -1,0 +1,491 @@
+Artist ID,Artist Name,Page Title,Name Found
+0,Drake,Drake (musician),True
+1,Taylor Swift,Taylor Swift,True
+2,Bad Bunny,Bad Bunny,True
+3,The Weeknd,The Weeknd,True
+4,Justin Bieber,Justin Bieber,True
+5,Ariana Grande,Ariana Grande,True
+6,Travis Scott,Travis Scott,True
+7,Kanye West,Kanye West,True
+8,Ed Sheeran,Ed Sheeran,True
+9,Eminem,Eminem,True
+10,Rihanna,Rihanna,True
+11,Billie Eilish,Billie Eilish,True
+12,Bruno Mars,Bruno Mars,True
+13,Kendrick Lamar,Kendrick Lamar,True
+14,Post Malone,Post Malone,True
+15,J Balvin,J Balvin,True
+17,BTS,BTS,True
+18,Ozuna,Ozuna,True
+19,Coldplay,Coldplay,True
+20,Juice WRLD,Juice Wrld,True
+21,Chris Brown,Chris Brown,True
+22,Nicki Minaj,Nicki Minaj,True
+23,Lana Del Rey,Lana Del Rey,True
+24,David Guetta,David Guetta,True
+25,Dua Lipa,Dua Lipa,True
+26,Daddy Yankee,Daddy Yankee,True
+27,Rauw Alejandro,Rauw Alejandro,True
+28,Anuel AA,Anuel AA,True
+29,XXXTENTACION,XXXTentacion,True
+30,Imagine Dragons,Imagine Dragons,True
+31,Lil Wayne,Lil Wayne,True
+32,21 Savage,21 Savage,True
+33,SZA,SZA,True
+34,Arijit Singh,Arijit Singh,True
+35,Lady Gaga,Lady Gaga,True
+36,KAROL G,Karol G,True
+37,Lil Baby,Lil Baby,True
+38,Maroon 5,Maroon 5,True
+39,Khalid,Khalid (singer),True
+40,Beyoncé,Beyoncé,True
+41,Maluma,Maluma,True
+42,Feid,Feid,True
+43,Calvin Harris,Calvin Harris,True
+44,Myke Towers,Myke Towers,True
+45,Linkin Park,Linkin Park,True
+46,Peso Pluma,Peso Pluma,True
+47,J. Cole,J. Cole,True
+48,Lil Uzi Vert,Lil Uzi Vert,True
+49,Sia,Sia,True
+50,Doja Cat,Doja Cat,True
+51,Shakira,Shakira,True
+52,Morgan Wallen,Morgan Wallen,True
+53,Young Thug,Young Thug,True
+54,Farruko,Farruko,True
+55,Shawn Mendes,Shawn Mendes,True
+56,Harry Styles,Harry Styles,True
+57,Queen,Queen (band),True
+58,Sam Smith,Sam Smith,True
+59,One Direction,One Direction,True
+60,Metro Boomin,Metro Boomin,True
+61,Olivia Rodrigo,Olivia Rodrigo,True
+62,Adele,Adele,True
+63,Pritam,Pritam Chakraborty,True
+64,Katy Perry,Katy Perry,True
+65,Gunna,Gunna (rapper),True
+66,Arctic Monkeys,Arctic Monkeys,True
+67,Fuerza Regida,Fuerza Regida,True
+68,Junior H,Junior H,True
+69,"Tyler, The Creator","Tyler, the Creator",True
+70,Selena Gomez,Selena Gomez,True
+71,Ty Dolla $ign,Ty Dolla Sign,True
+72,The Beatles,The Beatles,True
+73,Pitbull,Pitbull (rapper),True
+74,Nicky Jam,Nicky Jam,True
+75,Playboi Carti,Playboi Carti,True
+76,Halsey,John Halsey (musician),True
+77,Wiz Khalifa,Wiz Khalifa,True
+78,Michael Jackson,Michael Jackson,True
+79,Sabrina Carpenter,Sabrina Carpenter,True
+80,Frank Ocean,Frank Ocean,True
+82,JAŸ-Z,Jay-Z,True
+83,A$AP Rocky,ASAP Rocky,True
+84,Miley Cyrus,Miley Cyrus,True
+85,The Chainsmokers,The Chainsmokers,True
+86,Marshmello,Marshmello,True
+87,Cardi B,Cardi B,True
+88,Twenty One Pilots,Twenty One Pilots,True
+90,Arcángel,Arcángel,True
+91,Red Hot Chili Peppers,Red Hot Chili Peppers,True
+92,Camila Cabello,Camila Cabello,True
+93,$uicideboy$,Suicideboys,True
+94,OneRepublic,OneRepublic,True
+95,Avicii,Avicii,True
+96,Diplo,Diplo,True
+97,Snoop Dogg,Snoop Dogg,True
+98,Romeo Santos,Romeo Santos,True
+99,50 Cent,50 Cent,True
+100,Natanael Cano,Natanael Cano,True
+101,YoungBoy Never Broke Again,YoungBoy Never Broke Again,True
+102,Mac Miller,Mac Miller,True
+103,DaBaby,DaBaby,True
+104,Don Toliver,Don Toliver,True
+105,Zach Bryan,Zach Bryan,True
+106,Kygo,Kygo,True
+107,Sech,Sech (singer),True
+108,The Neighbourhood,The Neighbourhood,True
+109,Quavo,Quavo,True
+110,Henrique & Juliano,Henrique & Juliano,True
+111,Luke Combs,Luke Combs,True
+112,Elton John,Elton John,True
+113,Manuel Turizo,Manuel Turizo,True
+114,Trippie Redd,Trippie Redd,True
+115,Tate McRae,Tate McRae,True
+116,Lil Peep,Lil Peep,True
+117,Metallica,Metallica,True
+118,Don Omar,Don Omar,True
+119,USHER,Usher (musician),True
+120,Charlie Puth,Charlie Puth,True
+121,Justin Timberlake,Justin Timberlake,True
+122,Tiësto,Tiësto,True
+123,Sean Paul,Sean Paul,True
+124,Tyga,Tyga,True
+125,Kali Uchis,Kali Uchis,True
+126,Kodak Black,Kodak Black,True
+127,Jason Derulo,Jason Derulo,True
+128,BLACKPINK,Blackpink,True
+129,JHAYCO,Jhayco,True
+130,Bebe Rexha,Bebe Rexha,True
+131,Daft Punk,Daft Punk,True
+132,Luis Miguel,Luis Miguel,True
+133,Demi Lovato,Demi Lovato,True
+134,Akon,Akon,True
+135,AC/DC,AC/DC,True
+136,Sebastian Yatra,Sebastián Yatra,False
+137,Carín León,Carín León,True
+138,Alan Walker,Alan Walker,True
+139,A Boogie Wit da Hoodie,A Boogie wit da Hoodie,True
+140,Fleetwood Mac,Fleetwood Mac,True
+141,Hozier,Hozier,True
+142,Ellie Goulding,Ellie Goulding,True
+143,Radiohead,Radiohead,True
+144,Big Sean,Big Sean,True
+145,Flo Rida,Flo Rida,True
+146,P!nk,Pink (singer),True
+147,Nirvana,Nirvana (band),True
+148,Pop Smoke,Pop Smoke,True
+149,Britney Spears,Britney Spears,True
+150,James Arthur,James Arthur,True
+151,Tory Lanez,Tory Lanez,True
+152,Pharrell Williams,Pharrell Williams,True
+153,DJ Snake,DJ Snake,True
+154,Daniel Caesar,Daniel Caesar,True
+155,Black Eyed Peas,Black Eyed Peas,True
+156,Swae Lee,Swae Lee,True
+157,Shreya Ghoshal,Shreya Ghoshal,True
+158,Duki,Duki (rapper),True
+159,Bizarrap,Bizarrap,True
+160,Migos,Migos,True
+161,The Kid LAROI,The Kid Laroi,True
+162,Marília Mendonça,Marília Mendonça,True
+163,Anitta,Anitta (singer),True
+164,Green Day,Green Day,True
+165,Lil Durk,Lil Durk,True
+166,Polo G,Polo G,True
+167,A.R. Rahman,A. R. Rahman,False
+168,G-Eazy,G-Eazy,True
+169,Kid Cudi,Kid Cudi,True
+170,Justin Quiles,Justin Quiles,True
+171,Bob Marley & The Wailers,Bob Marley and the Wailers,False
+172,Stray Kids,Stray Kids,True
+173,Anirudh Ravichander,Anirudh Ravichander,True
+174,Ne-Yo,Ne-Yo,True
+175,Gucci Mane,Gucci Mane,True
+176,ROSALÍA,Rosalía,True
+177,Charli xcx,Charli XCX,True
+178,Joji,Joji (musician),True
+179,Fall Out Boy,Fall Out Boy,True
+180,PARTYNEXTDOOR,PartyNextDoor,True
+181,Jorge & Mateus,Jorge & Mateus,True
+182,Offset,Offset (rapper),True
+183,Panic! At The Disco,Panic! at the Disco,True
+184,Tame Impala,Tame Impala,True
+185,Quevedo,Quevedo (singer),True
+186,Morat,Morat (band),True
+187,Zara Larsson,Zara Larsson,True
+188,Tito Double P,Tito Double P,True
+189,Jul,Jul (rapper),True
+190,2Pac,Tupac Shakur,True
+191,Gorillaz,Gorillaz,True
+192,Lewis Capaldi,Lewis Capaldi,True
+193,Grupo Frontera,Grupo Frontera,True
+194,Camilo,Camilo (singer),True
+195,Lenny Tavárez,Lenny Tavárez,True
+196,2 Chainz,2 Chainz,True
+197,NF,NF (rapper),True
+198,Bryson Tiller,Bryson Tiller,True
+199,Rels B,Rels B,True
+200,Roddy Ricch,Roddy Ricch,True
+201,Guns N' Roses,Guns N' Roses,True
+202,Mariah Carey,Mariah Carey,True
+203,Noah Kahan,Noah Kahan,True
+204,Megan Thee Stallion,Megan Thee Stallion,True
+205,Christian Nodal,Christian Nodal,True
+206,Brent Faiyaz,Brent Faiyaz,True
+207,Martin Garrix,Martin Garrix,True
+208,Banda MS de Sergio Lizárraga,Banda MS,True
+209,Pink Floyd,Pink Floyd,True
+210,mgk,MGK,True
+211,Wisin & Yandel,Wisin & Yandel,True
+212,Dr. Dre,Dr. Dre,True
+214,Cigarettes After Sex,Cigarettes After Sex,True
+215,Childish Gambino,Donald Glover,True
+216,Wisin,Wisin,True
+217,Major Lazer,Major Lazer,True
+218,John Mayer,John Mayer,True
+219,Miguel,Roberto Miguel,True
+220,Lil Nas X,Lil Nas X,True
+221,System Of A Down,System of a Down,True
+222,Logic,Logic (rapper),True
+223,ABBA,ABBA,True
+224,Becky G,Becky G,True
+225,Yandel,Yandel,True
+226,Enrique Iglesias,Enrique Iglesias,True
+227,Lil Yachty,Lil Yachty,True
+228,Luis R Conriquez,Luis R. Conriquez,False
+229,Zion & Lennox,Zion & Lennox,True
+230,5 Seconds of Summer,5 Seconds of Summer,True
+231,Jack Harlow,Jack Harlow,True
+232,TWICE,Twice,True
+233,Ñengo Flow,Ñengo Flow,True
+234,Ava Max,Ava Max,True
+235,ZAYN,Zayn Malik,True
+236,Michael Bublé,Michael Bublé,True
+237,Macklemore,Macklemore,True
+238,Anne-Marie,Anne-Marie,True
+239,The Rolling Stones,The Rolling Stones,True
+240,Frank Sinatra,Frank Sinatra,True
+241,Robin Schulz,Robin Schulz,True
+242,Bryant Myers,Bryant Myers,True
+243,Gusttavo Lima,Gusttavo Lima,True
+244,Eladio Carrion,Eladio Carrión,False
+245,Grupo Firme,Grupo Firme,True
+247,Alicia Keys,Alicia Keys,True
+248,Kesha,Kesha,True
+249,LAUV,Lauv,True
+250,Madonna,Madonna,True
+251,Reik,Reik,True
+252,John Legend,John Legend,True
+253,Meghan Trainor,Meghan Trainor,True
+254,Lil Tecca,Lil Tecca,True
+255,Lorde,Lorde,True
+256,MC Ryan SP,MC Ryan SP,True
+257,Chris Stapleton,Chris Stapleton,True
+258,French Montana,French Montana,True
+259,Melanie Martinez,Melanie Martinez,True
+260,Elvis Presley,Elvis Presley,True
+261,Rick Ross,Rick Ross,True
+262,Cris MJ,Cris MJ,True
+263,Zedd,Zedd,True
+264,Paramore,Paramore,True
+265,Chance the Rapper,Chance the Rapper,True
+266,Ninho,Ninho,True
+267,blackbear,Blackbear (musician),True
+268,Creedence Clearwater Revival,Creedence Clearwater Revival,True
+269,T-Pain,T-Pain,True
+270,Jung Kook,Jung Kook,True
+271,Skrillex,Skrillex,True
+272,DJ Khaled,DJ Khaled,True
+273,Wizkid,Wizkid,True
+274,Oasis,Oasis (band),True
+275,Christina Aguilera,Christina Aguilera,True
+276,Slipknot,Slipknot (band),True
+277,Irshad Kamil,Irshad Kamil,True
+278,Little Mix,Little Mix,True
+279,Beéle,Beéle,True
+280,The Notorious B.I.G.,The Notorious B.I.G.,True
+281,Mitski,Mitski,True
+282,Tainy,Tainy,True
+284,Rammstein,Rammstein,True
+285,Labrinth,Labrinth,True
+286,Chencho Corleone,Chencho Corleone,True
+287,Darell,Darell (rapper),True
+288,Bon Jovi,Bon Jovi,True
+289,The Killers,The Killers,True
+290,blink-182,Blink-182,True
+291,Summer Walker,Summer Walker,True
+292,Jhené Aiko,Jhené Aiko,True
+293,Kehlani,Kehlani,True
+294,Clean Bandit,Clean Bandit,True
+295,David Bowie,David Bowie,True
+296,U2,U2,True
+297,Aventura,Aventura (band),True
+298,Foo Fighters,Foo Fighters,True
+299,The 1975,The 1975,True
+300,Maria Becerra,María Becerra,False
+301,Plan B,Plan B (musician),True
+302,Steve Lacy,Steve Lacy,True
+303,De La Ghetto,De la Ghetto,True
+304,Troye Sivan,Troye Sivan,True
+305,Conan Gray,Conan Gray,True
+306,Ludacris,Ludacris,True
+307,Burna Boy,Burna Boy,True
+308,Danny Ocean,Danny Ocean (singer),True
+309,Meek Mill,Meek Mill,True
+310,My Chemical Romance,My Chemical Romance,True
+311,Alessia Cara,Alessia Cara,True
+312,Vishal-Shekhar,Vishal–Shekhar,False
+313,Paulo Londra,Paulo Londra,True
+315,Yeat,Yeat,True
+316,Matheus & Kauan,Matheus & Kauan,True
+317,Alok,Alok (DJ),True
+318,Bring Me The Horizon,Bring Me the Horizon,True
+319,Central Cee,Central Cee,True
+321,Mac DeMarco,Mac DeMarco,True
+322,Benson Boone,Benson Boone,True
+323,Dalex,Dalex,True
+324,Nickelback,Nickelback,True
+325,Marc Anthony,Marc Anthony,True
+326,Maná,Maná,True
+327,Led Zeppelin,Led Zeppelin,True
+328,Måneskin,Måneskin,True
+329,Florida Georgia Line,Florida Georgia Line,True
+330,Luis Fonsi,Luis Fonsi,True
+331,RAYE,Raye,True
+332,Neton Vega,Netón Vega,False
+333,Gracie Abrams,Gracie Abrams,True
+334,Timbaland,Timbaland,True
+335,Jeremih,Jeremih,True
+336,The Lumineers,The Lumineers,True
+337,Oscar Maydon,Óscar Maydon,False
+338,Anderson .Paak,Anderson .Paak,True
+339,Chase Atlantic,Chase Atlantic,True
+340,Julión Álvarez y su Norteño Banda,Julión Álvarez,False
+341,Prince Royce,Prince Royce,True
+342,Bastille,Bastille (band),True
+343,Sfera Ebbasta,Sfera Ebbasta,True
+344,Florence + The Machine,Florence and the Machine,True
+345,YG,YG (rapper),True
+346,Alejandro Sanz,Alejandro Sanz,True
+347,Lil Tjay,Lil Tjay,True
+348,GIVĒON,Giveon,True
+349,Billy Joel,Billy Joel,True
+350,Luke Bryan,Luke Bryan,True
+351,Muse,Muse (band),True
+352,Jonas Blue,Jonas Blue,True
+353,Teddy Swims,Teddy Swims,True
+354,Juanes,Juanes,True
+355,Jennifer Lopez,Jennifer Lopez,True
+356,Cartel De Santa,Cartel de Santa,True
+357,T.I.,T.I.,True
+358,Gabito Ballesteros,Gabito Ballesteros,True
+359,El Alfa,El Alfa,True
+360,Alka Yagnik,Alka Yagnik,True
+361,Blessd,Blessd,True
+362,NATTI NATASHA,Natti Natasha,True
+363,Bruce Springsteen,Bruce Springsteen,True
+364,Alfredo Olivas,Alfredo Olivas,True
+365,Jonas Brothers,Jonas Brothers,True
+366,Hans Zimmer,Hans Zimmer,True
+367,Julia Michaels,Julia Michaels,True
+368,Deftones,Deftones,True
+369,Clairo,Clairo,True
+370,Whitney Houston,Whitney Houston,True
+371,Tove Lo,Tove Lo,True
+372,DJ Luian,DJ Luian,True
+373,Amy Winehouse,Amy Winehouse,True
+374,TV Girl,TV Girl,True
+375,Tanishk Bagchi,Tanishk Bagchi,True
+376,Dave,Dave Clark (musician),True
+377,Avril Lavigne,Avril Lavigne,True
+378,Lost Frequencies,Lost Frequencies,True
+379,Kings of Leon,Kings of Leon,True
+380,Joan Sebastian,Joan Sebastian,True
+381,Alejandro Fernández,Alejandro Fernández,True
+382,Glass Animals,Glass Animals,True
+383,Sachin-Jigar,Sachin–Jigar,False
+384,Fetty Wap,Fetty Wap,True
+385,NAV,Nav (rapper),True
+386,Jack Johnson,Jack Johnson (musician),True
+387,SEVENTEEN,Seventeen (South Korean band),True
+388,The Script,The Script,True
+389,TINI,Tini (singer),True
+390,Backstreet Boys,Backstreet Boys,True
+391,Jimin,Jimin,True
+392,Mambo Kingz,Anuel AA,False
+393,NLE Choppa,NLE Choppa,True
+394,GIMS,Gims,True
+395,Calibre 50,Calibre 50,True
+396,Chappell Roan,Chappell Roan,True
+397,Stevie Wonder,Stevie Wonder,True
+398,Juicy J,Juicy J,True
+399,Mark Ronson,Mark Ronson,True
+400,Kelly Clarkson,Kelly Clarkson,True
+401,The Offspring,The Offspring,True
+402,Bonez MC,Bonez MC,True
+403,Bibi Blocksberg,Corinna Harfouch,False
+404,Milo j,Milo J,True
+405,Jay Wheeler,Jay Wheeler,True
+406,felix jaehn,Felix Jaehn,True
+407,Niall Horan,Niall Horan,True
+408,6ix9ine,6ix9ine,True
+409,Nate Dogg,Nate Dogg,True
+410,Noriel,Noriel,True
+411,Vicente Fernández,Vicente Fernández,True
+412,Three Days Grace,Three Days Grace,True
+413,Aerosmith,Aerosmith,True
+414,Bee Gees,Bee Gees,True
+415,Udit Narayan,Udit Narayan,True
+416,Piso 21,Piso 21,True
+417,Rod Wave,Rod Wave,True
+418,Vance Joy,Vance Joy,True
+419,Bon Iver,Bon Iver,True
+420,Eslabon Armado,Eslabón Armado,False
+421,JENNIE,Jennie (singer),True
+422,Russ,Russ (rapper),True
+423,Rae Sremmurd,Rae Sremmurd,True
+424,Jess Glynne,Jess Glynne,True
+425,The Smiths,The Smiths,True
+426,Eagles,Eagles (band),True
+427,The Police,The Police,True
+428,Phil Collins,Phil Collins,True
+429,The Strokes,The Strokes,True
+430,Atif Aslam,Atif Aslam,True
+431,Ovy On The Drums,Ovy on the Drums,True
+432,Olivia Dean,Olivia Dean,True
+433,Dire Straits,Dire Straits,True
+434,NewJeans,NewJeans,True
+435,Avenged Sevenfold,Avenged Sevenfold,True
+436,Ricardo Arjona,Ricardo Arjona,True
+437,Los Ángeles Azules,Los Ángeles Azules,True
+438,Rex Orange County,Rex Orange County,True
+439,ScHoolboy Q,Schoolboy Q,True
+440,6LACK,6lack,True
+441,Disclosure,Disclosure (band),True
+442,Brytiago,Brytiago,True
+443,Alesso,Alesso,True
+444,RAF Camora,RAF Camora,True
+445,Nelly,Nelly,True
+446,Mumford & Sons,Mumford & Sons,True
+447,Kumaar,Rishi Kumaar,True
+448,Pearl Jam,Pearl Jam,True
+450,Ryan Castro,Ryan Castro,True
+451,Nelly Furtado,Nelly Furtado,True
+452,Wesley Safadão,Wesley Safadão,True
+453,Disturbed,Disturbed,True
+454,H.E.R.,H.E.R.,True
+455,Rita Ora,Rita Ora,True
+456,Kevin Gates,Kevin Gates,True
+457,beabadoobee,Beabadoobee,True
+458,Karan Aujla,Karan Aujla,True
+459,Céline Dion,Celine Dion,False
+460,Bryan Adams,Bryan Adams,True
+461,ENHYPEN,Enhypen,True
+462,Dominic Fike,Dominic Fike,True
+463,Ana Castela,Ana Castela,True
+464,LANY,LANY,True
+465,Johnny Cash,Johnny Cash,True
+466,B.o.B,B.o.B,True
+467,Jason Aldean,Jason Aldean,True
+468,Luan Santana,Luan Santana,True
+469,KHEA,Khea,True
+470,Maiara & Maraisa,Maiara & Maraisa,True
+472,Tiago PZK,Tiago PZK,True
+473,Tom Odell,Tom Odell,True
+474,Macklemore & Ryan Lewis,Macklemore & Ryan Lewis,True
+475,Thomas Rhett,Thomas Rhett,True
+476,MØ,MØ,True
+477,Five Finger Death Punch,Five Finger Death Punch,True
+478,Kane Brown,Kane Brown,True
+479,Laufey,Laufey (singer),True
+480,Grupo Menos É Mais,Menos É Mais,False
+481,Nicki Nicole,Nicki Nicole,True
+482,Moneybagg Yo,Moneybagg Yo,True
+483,Magenta,Magenta (Welsh band),True
+484,Ryan Lewis,Ryan Lewis,True
+485,Morad,Morad (rapper),True
+486,Calum Scott,Calum Scott,True
+487,TOMORROW X TOGETHER,Tomorrow X Together,True
+488,Grupo Marca Registrada,Grupo Marca Registrada,True
+489,benny blanco,Benny Blanco,True
+490,JID,JID,True
+491,YNW Melly,YNW Melly,True
+493,Los Temerarios,Los Temerarios,True
+492,Juan Gabriel,Juan Gabriel,True
+494,Jason Mraz,Jason Mraz,True
+495,The Cure,The Cure,True
+496,The Marías,The Marías,True
+497,Limp Bizkit,Limp Bizkit,True
+498,Korn,Korn,True
+499,Omar Courtz,Omar Courtz,True

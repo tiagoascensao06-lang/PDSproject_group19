@@ -1,0 +1,501 @@
+Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude
+0,https://en.wikipedia.org/wiki/Drake_(musician),Born,Toronto,/wiki/Toronto,43°39′09″N,79°22′54″W
+1,https://en.wikipedia.org/wiki/Taylor_Swift,Born,"West Reading, Pennsylvania","/wiki/West_Reading,_Pennsylvania",40°20′03″N,75°56′48″W
+2,https://en.wikipedia.org/wiki/Bad_Bunny,Born,"Bayamón, Puerto Rico","/wiki/Bayamón,_Puerto_Rico",18°22′48″N,66°09′48″W
+3,https://en.wikipedia.org/wiki/The_Weeknd,Born,Metropolitan Toronto,/wiki/Metropolitan_Toronto,43°42′26″N,79°22′50″W
+4,https://en.wikipedia.org/wiki/Justin_Bieber,Born,"London, Ontario","/wiki/London,_Ontario",42°59′6″N,81°14′43″W
+5,https://en.wikipedia.org/wiki/Ariana_Grande,Born,"Boca Raton, Florida","/wiki/Boca_Raton,_Florida",26°22′40″N,80°06′50″W
+6,https://en.wikipedia.org/wiki/Travis_Scott,Born,Houston,/wiki/Houston,29°45′24″N,95°21′55″W
+7,https://en.wikipedia.org/wiki/Kanye_West,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+8,https://en.wikipedia.org/wiki/Ed_Sheeran,Born,"Halifax, West Yorkshire","/wiki/Halifax,_West_Yorkshire",53°43′30″N,1°51′47″W
+9,https://en.wikipedia.org/wiki/Eminem,Born,"St. Joseph, Missouri","/wiki/St._Joseph,_Missouri",39°45′29″N,94°50′12″W
+10,https://en.wikipedia.org/wiki/Rihanna,Born,"Saint Michael, Barbados","/wiki/Saint_Michael,_Barbados",13°07′05″N,59°36′11″W
+11,https://en.wikipedia.org/wiki/Billie_Eilish,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+12,https://en.wikipedia.org/wiki/Bruno_Mars,Born,Honolulu,/wiki/Honolulu,21°18′N,157°51′W
+13,https://en.wikipedia.org/wiki/Kendrick_Lamar,Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
+14,https://en.wikipedia.org/wiki/Post_Malone,Born,"Syracuse, New York","/wiki/Syracuse,_New_York",43°02′49″N,76°08′40″W
+15,https://en.wikipedia.org/wiki/J_Balvin,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+16,https://en.wikipedia.org/wiki/Future_(rapper),Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+17,https://en.wikipedia.org/wiki/BTS,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+18,https://en.wikipedia.org/wiki/Ozuna,Born,"San Juan, Puerto Rico","/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W
+19,https://en.wikipedia.org/wiki/Coldplay,,,,,
+20,https://en.wikipedia.org/wiki/Juice_Wrld,Born,Chicago,/wiki/Chicago,41°52′55″N,87°37′40″W
+21,https://en.wikipedia.org/wiki/Chris_Brown,Born,"Tappahannock, Virginia","/wiki/Tappahannock,_Virginia",37°55′20″N,76°51′47″W
+22,https://en.wikipedia.org/wiki/Nicki_Minaj,Born,Port of Spain,/wiki/Port_of_Spain,10°40′N,61°31′W
+23,https://en.wikipedia.org/wiki/Lana_Del_Rey,Born,Manhattan,"/wiki/Manhattan,_New_York",40°42′46″N,74°00′21″W
+24,https://en.wikipedia.org/wiki/David_Guetta,Born,Paris,/wiki/Paris,48°51′24″N,2°21′08″E
+25,https://en.wikipedia.org/wiki/Dua_Lipa,Born,London,/wiki/London,51°30′26″N,0°7′39″W
+26,https://en.wikipedia.org/wiki/Daddy_Yankee,Born,"San Juan, Puerto Rico","/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W
+27,https://en.wikipedia.org/wiki/Rauw_Alejandro,Born,"San Juan, Puerto Rico","/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W
+28,https://en.wikipedia.org/wiki/Anuel_AA,Born,"Carolina, Puerto Rico","/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
+29,https://en.wikipedia.org/wiki/XXXTentacion,Born,"Plantation, Florida","/wiki/Plantation,_Florida",26°7′28″N,80°14′58″W
+30,https://en.wikipedia.org/wiki/Imagine_Dragons,Origin,"Las Vegas, Nevada",/wiki/Las_Vegas,36°10′9″N,115°8′26″W
+31,https://en.wikipedia.org/wiki/Lil_Wayne,Born,New Orleans,/wiki/New_Orleans,29°58′34″N,90°04′42″W
+32,https://en.wikipedia.org/wiki/21_Savage,Born,Plaistow,"/wiki/Plaistow,_Newham",51°31′27″N,0°01′28″E
+33,https://en.wikipedia.org/wiki/SZA,Born,St. Louis,/wiki/St._Louis,38°37′38″N,90°11′52″W
+34,https://en.wikipedia.org/wiki/Arijit_Singh,Born,Jiaganj,/wiki/Jiaganj_Azimganj,24°14′N,88°16′E
+35,https://en.wikipedia.org/wiki/Lady_Gaga,,,,,
+36,https://en.wikipedia.org/wiki/Karol_G,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+37,https://en.wikipedia.org/wiki/Lil_Baby,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+38,https://en.wikipedia.org/wiki/Maroon_5,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+39,https://en.wikipedia.org/wiki/Khalid_(singer),Born,"Fort Stewart, Georgia","/wiki/Fort_Stewart,_Georgia",31°52′48″N,81°36′27″W
+40,https://en.wikipedia.org/wiki/Beyonc%C3%A9,Born,Houston,/wiki/Houston,29°45′24″N,95°21′55″W
+41,https://en.wikipedia.org/wiki/Maluma,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+42,https://en.wikipedia.org/wiki/Feid,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+43,https://en.wikipedia.org/wiki/Calvin_Harris,Born,Dumfries,/wiki/Dumfries,55°04′12″N,3°36′11″W
+44,https://en.wikipedia.org/wiki/Myke_Towers,Born,"Río Piedras, Puerto Rico","/wiki/Río_Piedras,_Puerto_Rico",18°23′44″N,66°02′45″W
+45,https://en.wikipedia.org/wiki/Linkin_Park,Origin,"Agoura Hills, California","/wiki/Agoura_Hills,_California",34°9′12″N,118°45′42″W
+46,https://en.wikipedia.org/wiki/Peso_Pluma,Born,Zapopan,/wiki/Zapopan,20°43′N,103°24′W
+47,https://en.wikipedia.org/wiki/J._Cole,Born,Frankfurt,/wiki/Frankfurt,50°06′38″N,08°40′56″E
+48,https://en.wikipedia.org/wiki/Lil_Uzi_Vert,Born,Philadelphia,/wiki/Philadelphia,39°57′10″N,75°09′49″W
+49,https://en.wikipedia.org/wiki/Sia,Born,Adelaide,/wiki/Adelaide,34°55′39″S,138°36′00″E
+50,https://en.wikipedia.org/wiki/Doja_Cat,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+51,https://en.wikipedia.org/wiki/Shakira,Born,Barranquilla,/wiki/Barranquilla,10°59′00″N,74°48′07″W
+52,https://en.wikipedia.org/wiki/Morgan_Wallen,Born,"Sneedville, Tennessee","/wiki/Sneedville,_Tennessee",36°31′55″N,83°12′51″W
+53,https://en.wikipedia.org/wiki/Young_Thug,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+54,https://en.wikipedia.org/wiki/Farruko,Born,"Bayamón, Puerto Rico","/wiki/Bayamón,_Puerto_Rico",18°22′48″N,66°09′48″W
+55,https://en.wikipedia.org/wiki/Shawn_Mendes,Born,Toronto,/wiki/Toronto,43°39′09″N,79°22′54″W
+56,https://en.wikipedia.org/wiki/Harry_Styles,Born,Redditch,/wiki/Redditch,52°18′23″N,1°56′45″W
+57,https://en.wikipedia.org/wiki/Queen_(band),Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+58,https://en.wikipedia.org/wiki/Sam_Smith,Born,London,/wiki/London,51°30′26″N,0°7′39″W
+59,https://en.wikipedia.org/wiki/One_Direction,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+60,https://en.wikipedia.org/wiki/Metro_Boomin,Born,St. Louis,/wiki/St._Louis,38°37′38″N,90°11′52″W
+61,https://en.wikipedia.org/wiki/Olivia_Rodrigo,Born,"Murrieta, California","/wiki/Murrieta,_California",33°34′10″N,117°12′09″W
+62,https://en.wikipedia.org/wiki/Adele,,,,,
+63,https://en.wikipedia.org/wiki/Pritam_Chakraborty,Born,Calcutta,/wiki/Calcutta,22°34′03″N,88°22′12″E
+64,https://en.wikipedia.org/wiki/Katy_Perry,Born,"Santa Barbara, California","/wiki/Santa_Barbara,_California",34°25′N,119°42′W
+65,https://en.wikipedia.org/wiki/Gunna_(rapper),Born,"College Park, Georgia","/wiki/College_Park,_Georgia",33°37′03″N,84°28′03″W
+66,https://en.wikipedia.org/wiki/Arctic_Monkeys,Origin,Sheffield,/wiki/Sheffield,53°22′51″N,01°28′13″W
+67,https://en.wikipedia.org/wiki/Fuerza_Regida,Origin,"San Bernardino, California","/wiki/San_Bernardino,_California",34°6′15″N,117°17′32″W
+68,https://en.wikipedia.org/wiki/Junior_H,Born,Guanajuato,/wiki/Guanajuato,21°1′N,101°16′W
+69,"https://en.wikipedia.org/wiki/Tyler,_the_Creator",Born,"Hawthorne, California","/wiki/Hawthorne,_California",33°55′2″N,118°20′55″W
+70,https://en.wikipedia.org/wiki/Selena_Gomez,Born,"Grand Prairie, Texas","/wiki/Grand_Prairie,_Texas",32°42′55″N,96°57′58″W
+71,https://en.wikipedia.org/wiki/Ty_Dolla_Sign,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+72,https://en.wikipedia.org/wiki/The_Beatles,Origin,Liverpool,/wiki/Liverpool,53°24′26″N,2°59′30″W
+73,https://en.wikipedia.org/wiki/Pitbull_(rapper),,,,,
+74,https://en.wikipedia.org/wiki/Nicky_Jam,Born,"Lawrence, Massachusetts","/wiki/Lawrence,_Massachusetts",42°42′25″N,71°09′49″W
+75,https://en.wikipedia.org/wiki/Playboi_Carti,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+76,https://en.wikipedia.org/wiki/John_Halsey_(musician),Born,Highgate,/wiki/Highgate,51°34′18″N,0°08′41″W
+77,https://en.wikipedia.org/wiki/Wiz_Khalifa,Born,"Minot, North Dakota","/wiki/Minot,_North_Dakota",48°14′15.41″N,101°16′44.42″W
+78,https://en.wikipedia.org/wiki/Michael_Jackson,Born,"Gary, Indiana","/wiki/Gary,_Indiana",41°35′26″N,87°20′49″W
+79,https://en.wikipedia.org/wiki/Sabrina_Carpenter,Born,"Quakertown, Pennsylvania","/wiki/Quakertown,_Pennsylvania",40°26′26″N,75°20′26″W
+80,https://en.wikipedia.org/wiki/Frank_Ocean,Born,"Long Beach, California","/wiki/Long_Beach,_California",33°46′6″N,118°11′44″W
+81,,,,,,
+82,https://en.wikipedia.org/wiki/Jay-Z,,,,,
+83,https://en.wikipedia.org/wiki/ASAP_Rocky,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+84,https://en.wikipedia.org/wiki/Miley_Cyrus,Born,"Franklin, Tennessee","/wiki/Franklin,_Tennessee",35°55′45″N,86°51′27″W
+85,https://en.wikipedia.org/wiki/The_Chainsmokers,Origin,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+86,https://en.wikipedia.org/wiki/Marshmello,Born,Philadelphia,/wiki/Philadelphia,39°57′10″N,75°09′49″W
+87,https://en.wikipedia.org/wiki/Cardi_B,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+88,https://en.wikipedia.org/wiki/Twenty_One_Pilots,Origin,"Columbus, Ohio","/wiki/Columbus,_Ohio",39°57′44″N,83°00′02″W
+89,,,,,,
+90,https://en.wikipedia.org/wiki/Arc%C3%A1ngel,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+91,https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers,,,,,
+92,https://en.wikipedia.org/wiki/Camila_Cabello,Born,Cojímar,/wiki/Cojímar,23°08′06″N,82°23′38″W
+93,https://en.wikipedia.org/wiki/Suicideboys,Origin,"New Orleans, Louisiana","/wiki/New_Orleans,_Louisiana",29°58′34″N,90°04′42″W
+94,https://en.wikipedia.org/wiki/OneRepublic,Origin,"Colorado Springs, Colorado","/wiki/Colorado_Springs,_Colorado",38°51′28″N,104°36′21″W
+95,https://en.wikipedia.org/wiki/Avicii,Born,Stockholm,/wiki/Stockholm,59°19′46″N,18°4′7″E
+96,https://en.wikipedia.org/wiki/Diplo,Born,"Tupelo, Mississippi","/wiki/Tupelo,_Mississippi",34°15′35″N,88°43′33″W
+97,https://en.wikipedia.org/wiki/Snoop_Dogg,Born,"Long Beach, California","/wiki/Long_Beach,_California",33°46′6″N,118°11′44″W
+98,https://en.wikipedia.org/wiki/Romeo_Santos,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+99,https://en.wikipedia.org/wiki/50_Cent,,,,,
+100,https://en.wikipedia.org/wiki/Natanael_Cano,Born,Hermosillo,/wiki/Hermosillo,29°05′56″N,110°57′15″W
+101,https://en.wikipedia.org/wiki/YoungBoy_Never_Broke_Again,Born,"Baton Rouge, Louisiana","/wiki/Baton_Rouge,_Louisiana",30°26′51″N,91°10′43″W
+102,https://en.wikipedia.org/wiki/Mac_Miller,Born,Pittsburgh,/wiki/Pittsburgh,40°26′23″N,79°58′35″W
+103,https://en.wikipedia.org/wiki/DaBaby,Born,Cleveland,/wiki/Cleveland,41°29′57″N,81°41′41″W
+104,https://en.wikipedia.org/wiki/Don_Toliver,Born,Houston,/wiki/Houston,29°45′24″N,95°21′55″W
+105,https://en.wikipedia.org/wiki/Zach_Bryan,Born,Yokosuka,/wiki/Yokosuka,35°16′53.4″N,139°40′19.5″E
+106,https://en.wikipedia.org/wiki/Kygo,Born,Singapore,/wiki/Singapore,1°17′N,103°50′E
+107,https://en.wikipedia.org/wiki/Sech_(singer),Born,Río Abajo,/wiki/Río_Abajo,9°01′10″N,79°30′05″W
+108,https://en.wikipedia.org/wiki/The_Neighbourhood,Origin,"Newbury Park, California","/wiki/Newbury_Park,_California",34°11′03″N,118°54′35″W
+109,https://en.wikipedia.org/wiki/Quavo,Born,"Athens, Georgia","/wiki/Athens,_Georgia",33°57′N,83°23′W
+110,https://en.wikipedia.org/wiki/Henrique_%26_Juliano,Origin,Palmeirópolis,/wiki/Palmeirópolis,13°04′S,48°22′W
+111,https://en.wikipedia.org/wiki/Luke_Combs,Born,"Huntersville, North Carolina","/wiki/Huntersville,_North_Carolina",35°24′22″N,80°52′18″W
+112,https://en.wikipedia.org/wiki/Elton_John,Born,Pinner,/wiki/Pinner,51°35′36″N,0°23′22″W
+113,https://en.wikipedia.org/wiki/Manuel_Turizo,Born,Montería,/wiki/Montería,8°45′N,75°53′W
+114,https://en.wikipedia.org/wiki/Trippie_Redd,Born,"Canton, Ohio","/wiki/Canton,_Ohio",40°47′55″N,81°22′30″W
+115,https://en.wikipedia.org/wiki/Tate_McRae,Born,Calgary,/wiki/Calgary,51°02′51″N,114°03′45″W
+116,https://en.wikipedia.org/wiki/Lil_Peep,Born,"Allentown, Pennsylvania","/wiki/Allentown,_Pennsylvania",40°36′06″N,75°28′38″W
+117,https://en.wikipedia.org/wiki/Metallica,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+118,https://en.wikipedia.org/wiki/Don_Omar,Born,"Santurce, San Juan, Puerto Rico","/wiki/Santurce,_San_Juan,_Puerto_Rico",18°26′48″N,66°04′08″W
+119,https://en.wikipedia.org/wiki/Usher_(musician),Born,Dallas,/wiki/Dallas,32°46′45″N,96°48′32″W
+120,https://en.wikipedia.org/wiki/Charlie_Puth,Born,Rumson,"/wiki/Rumson,_New_Jersey",40°22′19″N,73°59′58″W
+121,https://en.wikipedia.org/wiki/Justin_Timberlake,Born,"Memphis, Tennessee","/wiki/Memphis,_Tennessee",35°8′46″N,90°3′7″W
+122,https://en.wikipedia.org/wiki/Ti%C3%ABsto,Born,Breda,/wiki/Breda,51°35′20″N,04°46′33″E
+123,https://en.wikipedia.org/wiki/Sean_Paul,Born,"Kingston, Jamaica","/wiki/Kingston,_Jamaica",17°58′17″N,76°47′35″W
+124,https://en.wikipedia.org/wiki/Tyga,Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
+125,https://en.wikipedia.org/wiki/Kali_Uchis,Born,"Alexandria, Virginia","/wiki/Alexandria,_Virginia",38°49′13″N,77°03′01″W
+126,https://en.wikipedia.org/wiki/Kodak_Black,Born,"Pompano Beach, Florida","/wiki/Pompano_Beach,_Florida",26°14′5″N,80°7′32″W
+127,https://en.wikipedia.org/wiki/Jason_Derulo,Born,"Miramar, Florida","/wiki/Miramar,_Florida",25°58′36″N,80°19′23″W
+128,https://en.wikipedia.org/wiki/Blackpink,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+129,https://en.wikipedia.org/wiki/Jhayco,Born,Río Piedras,"/wiki/Río_Piedras,_Puerto_Rico",18°23′44″N,66°02′45″W
+130,https://en.wikipedia.org/wiki/Bebe_Rexha,,,,,
+131,https://en.wikipedia.org/wiki/Daft_Punk,,,,,
+132,https://en.wikipedia.org/wiki/Luis_Miguel,Born,San Juan,"/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W
+133,https://en.wikipedia.org/wiki/Demi_Lovato,Born,"Albuquerque, New Mexico","/wiki/Albuquerque,_New_Mexico",35°5′4″N,106°39′6″W
+134,https://en.wikipedia.org/wiki/Akon,Born,St. Louis,/wiki/St._Louis,38°37′38″N,90°11′52″W
+135,https://en.wikipedia.org/wiki/AC/DC,Origin,Sydney,/wiki/Sydney,33°52′4″S,151°12′36″E
+136,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Yatra,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+137,https://en.wikipedia.org/wiki/Car%C3%ADn_Le%C3%B3n,Born,Hermosillo,/wiki/Hermosillo,29°05′56″N,110°57′15″W
+138,https://en.wikipedia.org/wiki/Alan_Walker,Born,Northampton,/wiki/Northampton,52°13′49″N,0°53′38″W
+139,https://en.wikipedia.org/wiki/A_Boogie_wit_da_Hoodie,Born,The Bronx,/wiki/The_Bronx,40°50′14″N,73°53′10″W
+140,https://en.wikipedia.org/wiki/Fleetwood_Mac,,,,,
+141,https://en.wikipedia.org/wiki/Hozier,Born,"Newcastle, County Wicklow","/wiki/Newcastle,_County_Wicklow",53°04′09″N,6°03′44″W
+142,https://en.wikipedia.org/wiki/Ellie_Goulding,Born,Hereford,/wiki/Hereford,52°03′22″N,2°42′58″W
+143,https://en.wikipedia.org/wiki/Radiohead,Origin,Abingdon,/wiki/Abingdon-on-Thames,51°40′18″N,01°16′42″W
+144,https://en.wikipedia.org/wiki/Big_Sean,Born,"Santa Monica, California","/wiki/Santa_Monica,_California",34°01′19″N,118°28′53″W
+145,https://en.wikipedia.org/wiki/Flo_Rida,Born,"Miami Gardens, Florida","/wiki/Miami_Gardens,_Florida",25°56′31″N,80°15′23″W
+146,https://en.wikipedia.org/wiki/Pink_(singer),Born,"Doylestown, Pennsylvania","/wiki/Doylestown,_Pennsylvania",40°18′46″N,75°07′44″W
+147,https://en.wikipedia.org/wiki/Nirvana_(band),Origin,"Aberdeen, Washington","/wiki/Aberdeen,_Washington",46°57′31″N,123°48′38″W
+148,https://en.wikipedia.org/wiki/Pop_Smoke,Born,Brooklyn,/wiki/Brooklyn,40°39′N,73°57′W
+149,https://en.wikipedia.org/wiki/Britney_Spears,Born,"McComb, Mississippi","/wiki/McComb,_Mississippi",31°14′40.10″N,90°28′17.73″W
+150,https://en.wikipedia.org/wiki/James_Arthur,Born,"Middlesbrough, North Yorkshire","/wiki/Middlesbrough,_North_Yorkshire",54°34′34″N,1°14′05″W
+151,https://en.wikipedia.org/wiki/Tory_Lanez,Born,Brampton,/wiki/Brampton,43°41′18″N,79°45′39″W
+152,https://en.wikipedia.org/wiki/Pharrell_Williams,Born,"Virginia Beach, Virginia","/wiki/Virginia_Beach,_Virginia",36°51′00″N,75°58′40″W
+153,https://en.wikipedia.org/wiki/DJ_Snake,Born,Paris,/wiki/Paris,48°51′24″N,2°21′08″E
+154,https://en.wikipedia.org/wiki/Daniel_Caesar,Born,"Scarborough, Ontario","/wiki/Scarborough,_Ontario",43°45′21″N,79°13′51″W
+155,https://en.wikipedia.org/wiki/Black_Eyed_Peas,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+156,https://en.wikipedia.org/wiki/Swae_Lee,Born,"Inglewood, California","/wiki/Inglewood,_California",33°57′27″N,118°20′46″W
+157,https://en.wikipedia.org/wiki/Shreya_Ghoshal,Born,Berhampore,/wiki/Berhampore,24°06′N,88°15′E
+158,https://en.wikipedia.org/wiki/Duki_(rapper),,,,,
+159,https://en.wikipedia.org/wiki/Bizarrap,Born,Ramos Mejía,/wiki/Ramos_Mejía,34°39′S,58°34′W
+160,https://en.wikipedia.org/wiki/Migos,Origin,"Lawrenceville, Georgia","/wiki/Lawrenceville,_Georgia",33°57′08″N,83°59′36″W
+161,https://en.wikipedia.org/wiki/The_Kid_Laroi,Born,Sydney,/wiki/Sydney,33°52′4″S,151°12′36″E
+162,https://en.wikipedia.org/wiki/Mar%C3%ADlia_Mendon%C3%A7a,Born,Cristianópolis,/wiki/Cristianópolis,17°11′56″S,48°41′53″W
+163,https://en.wikipedia.org/wiki/Anitta_(singer),Born,Rio de Janeiro,/wiki/Rio_de_Janeiro,22°54′40″S,43°12′20″W
+164,https://en.wikipedia.org/wiki/Green_Day,Origin,"Rodeo, California","/wiki/Rodeo,_California",38°01′59″N,122°16′01″W
+165,https://en.wikipedia.org/wiki/Lil_Durk,Born,Chicago,/wiki/Chicago,41°52′55″N,87°37′40″W
+166,https://en.wikipedia.org/wiki/Polo_G,Born,Chicago,/wiki/Chicago,41°52′55″N,87°37′40″W
+167,https://en.wikipedia.org/wiki/A._R._Rahman,Born,Madras,/wiki/Madras,13°04′57″N,80°16′30″E
+168,https://en.wikipedia.org/wiki/G-Eazy,Born,"Oakland, California","/wiki/Oakland,_California",37°48′16″N,122°16′15″W
+169,https://en.wikipedia.org/wiki/Kid_Cudi,Born,Cleveland,/wiki/Cleveland,41°29′57″N,81°41′41″W
+170,https://en.wikipedia.org/wiki/Justin_Quiles,Born,"Bridgeport, Connecticut","/wiki/Bridgeport,_Connecticut",41°11′11″N,73°11′44″W
+171,https://en.wikipedia.org/wiki/Bob_Marley_and_the_Wailers,Origin,"Kingston, Jamaica","/wiki/Kingston,_Jamaica",17°58′17″N,76°47′35″W
+172,https://en.wikipedia.org/wiki/Stray_Kids,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+173,https://en.wikipedia.org/wiki/Anirudh_Ravichander,Born,Chennai,/wiki/Chennai,13°04′57″N,80°16′30″E
+174,https://en.wikipedia.org/wiki/Ne-Yo,Born,"Camden, Arkansas","/wiki/Camden,_Arkansas",33°35′4″N,92°50′3″W
+175,https://en.wikipedia.org/wiki/Gucci_Mane,Born,"Bessemer, Alabama","/wiki/Bessemer,_Alabama",33°22′16″N,86°58′22″W
+176,https://en.wikipedia.org/wiki/Rosal%C3%ADa,Born,Sant Cugat del Vallès,/wiki/Sant_Cugat_del_Vallès,41°28′N,2°05′E
+177,https://en.wikipedia.org/wiki/Charli_XCX,Born,Cambridge,/wiki/Cambridge,52°12′18″N,00°07′21″E
+178,https://en.wikipedia.org/wiki/Joji_(musician),Born,Osaka,/wiki/Osaka,34°41′38″N,135°30′8″E
+179,https://en.wikipedia.org/wiki/Fall_Out_Boy,Origin,"Wilmette, Illinois","/wiki/Wilmette,_Illinois",42°04′38″N,87°43′25″W
+180,https://en.wikipedia.org/wiki/PartyNextDoor,Born,Mississauga,/wiki/Mississauga,43°36′N,79°39′W
+181,https://en.wikipedia.org/wiki/Jorge_%26_Mateus,Origin,Itumbiara,/wiki/Itumbiara,18°25′0″S,49°13′0″W
+182,https://en.wikipedia.org/wiki/Offset_(rapper),Born,"Lawrenceville, Georgia","/wiki/Lawrenceville,_Georgia",33°57′08″N,83°59′36″W
+183,https://en.wikipedia.org/wiki/Panic!_at_the_Disco,Origin,"Las Vegas, Nevada",/wiki/Las_Vegas,36°10′9″N,115°8′26″W
+184,https://en.wikipedia.org/wiki/Tame_Impala,Origin,Perth,/wiki/Perth,32°00′S,115°54′E
+185,https://en.wikipedia.org/wiki/Quevedo_(singer),Born,Madrid,/wiki/Madrid,40°25′01″N,3°42′12″W
+186,https://en.wikipedia.org/wiki/Morat_(band),Origin,Bogotá,/wiki/Bogotá,4°42′40″N,74°4′20″W
+187,https://en.wikipedia.org/wiki/Zara_Larsson,Born,Solna,/wiki/Solna,59°21′N,18°00′E
+188,https://en.wikipedia.org/wiki/Tito_Double_P,Born,Tepic,/wiki/Tepic,21°30′30″N,104°53′35″W
+189,https://en.wikipedia.org/wiki/Jul_(rapper),Born,Marseille,/wiki/Marseille,43°17′47″N,5°22′12″E
+190,https://en.wikipedia.org/wiki/Tupac_Shakur,Born,Manhattan,/wiki/Manhattan,40°42′46″N,74°00′21″W
+191,https://en.wikipedia.org/wiki/Gorillaz,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+192,https://en.wikipedia.org/wiki/Lewis_Capaldi,Born,Glasgow,/wiki/Glasgow,55°51′40″N,04°15′00″W
+193,https://en.wikipedia.org/wiki/Grupo_Frontera,Origin,"Edinburg, Texas","/wiki/Edinburg,_Texas",26°18′15″N,98°9′50″W
+194,https://en.wikipedia.org/wiki/Camilo_(singer),Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+195,https://en.wikipedia.org/wiki/Lenny_Tav%C3%A1rez,Born,San Juan,/wiki/San_Juan_(Puerto_Rico),18°24′23″N,66°3′50″W
+196,https://en.wikipedia.org/wiki/2_Chainz,Born,"College Park, Georgia","/wiki/College_Park,_Georgia",33°37′03″N,84°28′03″W
+197,https://en.wikipedia.org/wiki/NF_(rapper),Born,"Gladwin, Michigan","/wiki/Gladwin,_Michigan",43°58′59″N,84°29′23″W
+198,https://en.wikipedia.org/wiki/Bryson_Tiller,Born,"Louisville, Kentucky","/wiki/Louisville,_Kentucky",38°15′22″N,85°45′05″W
+199,https://en.wikipedia.org/wiki/Rels_B,Born,Palma de Mallorca,/wiki/Palma_de_Mallorca,39°34′N,2°39′E
+200,https://en.wikipedia.org/wiki/Roddy_Ricch,Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
+201,https://en.wikipedia.org/wiki/Guns_N%27_Roses,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+202,https://en.wikipedia.org/wiki/Mariah_Carey,Born,"Huntington, New York","/wiki/Huntington,_New_York",40°51′36″N,73°21′8″W
+203,https://en.wikipedia.org/wiki/Noah_Kahan,Born,"Strafford, Vermont","/wiki/Strafford,_Vermont",43°52′12″N,72°22′38″W
+204,https://en.wikipedia.org/wiki/Megan_Thee_Stallion,Born,San Antonio,/wiki/San_Antonio,29°25′30″N,98°29′38″W
+205,https://en.wikipedia.org/wiki/Christian_Nodal,Born,Caborca,/wiki/Caborca,30°43′N,112°09′W
+206,https://en.wikipedia.org/wiki/Brent_Faiyaz,Born,"Columbia, Maryland","/wiki/Columbia,_Maryland",39°12′13″N,76°51′25″W
+207,https://en.wikipedia.org/wiki/Martin_Garrix,Born,Amstelveen,/wiki/Amstelveen,52°18′N,4°51′E
+208,https://en.wikipedia.org/wiki/Banda_MS,Origin,Mazatlán,/wiki/Mazatlán,23°13′N,106°25′W
+209,https://en.wikipedia.org/wiki/Pink_Floyd,,,,,
+210,https://en.wikipedia.org/wiki/MGK,Born,Houston,/wiki/Houston,29°45′24″N,95°21′55″W
+211,https://en.wikipedia.org/wiki/Wisin_%26_Yandel,Origin,"Cayey, Puerto Rico","/wiki/Cayey,_Puerto_Rico",18°06′42″N,66°09′57″W
+212,https://en.wikipedia.org/wiki/Dr._Dre,Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
+213,,,,,,
+214,https://en.wikipedia.org/wiki/Cigarettes_After_Sex,Origin,"El Paso, Texas","/wiki/El_Paso,_Texas",31°45′33″N,106°29′19″W
+215,https://en.wikipedia.org/wiki/Donald_Glover,Born,Edwards Air Force Base,/wiki/Edwards_Air_Force_Base,34°54′20″N,117°53′01″W
+216,https://en.wikipedia.org/wiki/Wisin,Born,Cayey,"/wiki/Cayey,_Puerto_Rico",18°06′42″N,66°09′57″W
+217,https://en.wikipedia.org/wiki/Major_Lazer,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+218,https://en.wikipedia.org/wiki/John_Mayer,Born,"Bridgeport, Connecticut","/wiki/Bridgeport,_Connecticut",41°11′11″N,73°11′44″W
+219,,,,,,
+220,https://en.wikipedia.org/wiki/Lil_Nas_X,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+221,https://en.wikipedia.org/wiki/System_of_a_Down,Origin,"Glendale, California","/wiki/Glendale,_California",34°08′46″N,118°15′18″W
+222,https://en.wikipedia.org/wiki/Logic_(rapper),Born,"Rockville, Maryland","/wiki/Rockville,_Maryland",39°04′48″N,77°08′34″W
+223,https://en.wikipedia.org/wiki/ABBA,Origin,Stockholm,/wiki/Stockholm,59°19′46″N,18°4′7″E
+224,https://en.wikipedia.org/wiki/Becky_G,Born,"Inglewood, California","/wiki/Inglewood,_California",33°57′27″N,118°20′46″W
+225,https://en.wikipedia.org/wiki/Yandel,Born,Cayey,"/wiki/Cayey,_Puerto_Rico",18°06′42″N,66°09′57″W
+226,https://en.wikipedia.org/wiki/Enrique_Iglesias,Born,Madrid,/wiki/Madrid,40°25′01″N,3°42′12″W
+227,https://en.wikipedia.org/wiki/Lil_Yachty,Born,"Mableton, Georgia","/wiki/Mableton,_Georgia",33°49′06″N,84°34′34″W
+228,https://en.wikipedia.org/wiki/Luis_R._Conriquez,Born,Caborca,/wiki/Caborca,30°43′N,112°09′W
+229,https://en.wikipedia.org/wiki/Zion_%26_Lennox,Origin,"Carolina, Puerto Rico","/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
+230,https://en.wikipedia.org/wiki/5_Seconds_of_Summer,Origin,Sydney,/wiki/Sydney,33°52′4″S,151°12′36″E
+231,https://en.wikipedia.org/wiki/Jack_Harlow,Born,"Louisville, Kentucky","/wiki/Louisville,_Kentucky",38°15′22″N,85°45′05″W
+232,https://en.wikipedia.org/wiki/Twice,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+233,https://en.wikipedia.org/wiki/%C3%91engo_Flow,Born,"Río Piedras, Puerto Rico","/wiki/Río_Piedras,_Puerto_Rico",18°23′44″N,66°02′45″W
+234,https://en.wikipedia.org/wiki/Ava_Max,Born,Milwaukee,/wiki/Milwaukee,43°03′N,87°57′W
+235,,,,,,
+236,https://en.wikipedia.org/wiki/Michael_Bubl%C3%A9,Born,Burnaby,/wiki/Burnaby,49°16′N,122°58′W
+237,https://en.wikipedia.org/wiki/Macklemore,Born,Seattle,/wiki/Seattle,47°36′14″N,122°19′48″W
+238,https://en.wikipedia.org/wiki/Anne-Marie,Born,East Tilbury,/wiki/East_Tilbury,51°27′57″N,0°25′46″E
+239,https://en.wikipedia.org/wiki/The_Rolling_Stones,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+240,https://en.wikipedia.org/wiki/Frank_Sinatra,Born,"Hoboken, New Jersey","/wiki/Hoboken,_New_Jersey",40°44′42″N,74°01′57″W
+241,https://en.wikipedia.org/wiki/Robin_Schulz,Born,Osnabrück,/wiki/Osnabrück,52°17′N,8°3′E
+242,https://en.wikipedia.org/wiki/Bryant_Myers,Born,Carolina,"/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
+243,https://en.wikipedia.org/wiki/Gusttavo_Lima,Born,Presidente Olegário,/wiki/Presidente_Olegário,18°25′04″S,46°25′04″W
+244,https://en.wikipedia.org/wiki/Eladio_Carri%C3%B3n,Born,"Kansas City, Kansas","/wiki/Kansas_City,_Kansas",39°6′24″N,94°40′35″W
+245,https://en.wikipedia.org/wiki/Grupo_Firme,Origin,Tijuana,/wiki/Tijuana,32°31′30″N,117°02′0″W
+246,,,,,,
+247,https://en.wikipedia.org/wiki/Alicia_Keys,,,,,
+248,https://en.wikipedia.org/wiki/Kesha,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+249,https://en.wikipedia.org/wiki/Lauv,Born,San Francisco,/wiki/San_Francisco,37°46′39″N,122°24′59″W
+250,https://en.wikipedia.org/wiki/Madonna,Born,"Bay City, Michigan","/wiki/Bay_City,_Michigan",43°35′42″N,83°53′19″W
+251,https://en.wikipedia.org/wiki/Reik,Origin,Mexicali,/wiki/Mexicali,32°39′48″N,115°28′04″W
+252,https://en.wikipedia.org/wiki/John_Legend,Born,"Springfield, Ohio","/wiki/Springfield,_Ohio",39°55′12″N,83°46′15″W
+253,https://en.wikipedia.org/wiki/Meghan_Trainor,Born,Nantucket,/wiki/Nantucket,41°16′58″N,70°5′58″W
+254,https://en.wikipedia.org/wiki/Lil_Tecca,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+255,https://en.wikipedia.org/wiki/Lorde,Born,Takapuna,/wiki/Takapuna,36°47′13″S,174°46′19″E
+256,https://en.wikipedia.org/wiki/MC_Ryan_SP,Born,São Paulo,/wiki/São_Paulo,23°33′S,46°38′W
+257,https://en.wikipedia.org/wiki/Chris_Stapleton,Born,"Lexington, Kentucky","/wiki/Lexington,_Kentucky",38°02′47″N,84°29′49″W
+258,https://en.wikipedia.org/wiki/French_Montana,Born,Casablanca,/wiki/Casablanca,33°32′N,7°35′W
+259,https://en.wikipedia.org/wiki/Melanie_Martinez,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+260,https://en.wikipedia.org/wiki/Elvis_Presley,Born,"Tupelo, Mississippi","/wiki/Tupelo,_Mississippi",34°15′35″N,88°43′33″W
+261,https://en.wikipedia.org/wiki/Rick_Ross,Born,"Clarksdale, Mississippi","/wiki/Clarksdale,_Mississippi",34°12′N,90°34′W
+262,https://en.wikipedia.org/wiki/Cris_MJ,Born,La Serena,"/wiki/La_Serena,_Chile",29°54′S,71°15′W
+263,https://en.wikipedia.org/wiki/Zedd,Born,Saratov,/wiki/Saratov,51°31′48″N,46°02′06″E
+264,https://en.wikipedia.org/wiki/Paramore,Origin,"Franklin, Tennessee","/wiki/Franklin,_Tennessee",35°55′45″N,86°51′27″W
+265,https://en.wikipedia.org/wiki/Chance_the_Rapper,Born,Chicago,/wiki/Chicago,41°52′55″N,87°37′40″W
+266,https://en.wikipedia.org/wiki/Ninho,Born,Paris,/wiki/Paris,48°51′24″N,2°21′08″E
+267,https://en.wikipedia.org/wiki/Blackbear_(musician),Born,"Daytona Beach, Florida","/wiki/Daytona_Beach,_Florida",29°12′39″N,81°05′22″W
+268,https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival,Origin,"El Cerrito, California","/wiki/El_Cerrito,_California",37°54′57″N,122°18′42″W
+269,https://en.wikipedia.org/wiki/T-Pain,Born,"Tallahassee, Florida","/wiki/Tallahassee,_Florida",30°26′31″N,84°16′55″W
+270,https://en.wikipedia.org/wiki/Jung_Kook,Born,Busan,/wiki/Busan,35°10′48″N,129°04′30″E
+271,https://en.wikipedia.org/wiki/Skrillex,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+272,https://en.wikipedia.org/wiki/DJ_Khaled,Born,New Orleans,/wiki/New_Orleans,29°58′34″N,90°04′42″W
+273,https://en.wikipedia.org/wiki/Wizkid,Born,Ojuelegba,/wiki/Ojuelegba,6°30′33.372″N,3°22′0.66″E
+274,https://en.wikipedia.org/wiki/Oasis_(band),Origin,Manchester,/wiki/Manchester,53°28′46″N,2°14′43″W
+275,https://en.wikipedia.org/wiki/Christina_Aguilera,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+276,https://en.wikipedia.org/wiki/Slipknot_(band),Origin,"Des Moines, Iowa","/wiki/Des_Moines,_Iowa",41°35′27″N,93°37′15″W
+277,https://en.wikipedia.org/wiki/Irshad_Kamil,Born,Malerkotla,/wiki/Malerkotla,30°31′00″N,75°53′00″E
+278,https://en.wikipedia.org/wiki/Little_Mix,,,,,
+279,https://en.wikipedia.org/wiki/Be%C3%A9le,Born,Barranquilla,/wiki/Barranquilla,10°59′00″N,74°48′07″W
+280,https://en.wikipedia.org/wiki/The_Notorious_B.I.G.,,,,,
+281,https://en.wikipedia.org/wiki/Mitski,Born,Mie Prefecture,/wiki/Mie_Prefecture,34°42′N,136°30′E
+282,https://en.wikipedia.org/wiki/Tainy,Born,"San Juan, Puerto Rico","/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W
+283,,,,,,
+284,https://en.wikipedia.org/wiki/Rammstein,Origin,Berlin,/wiki/Berlin,52°31′12″N,13°24′18″E
+285,https://en.wikipedia.org/wiki/Labrinth,Born,Hackney,/wiki/London_Borough_of_Hackney,51°33′00″N,0°03′30″W
+286,https://en.wikipedia.org/wiki/Chencho_Corleone,Born,Guayama,"/wiki/Guayama,_Puerto_Rico",17°58′27″N,66°06′36″W
+287,https://en.wikipedia.org/wiki/Darell_(rapper),Born,Puerto Rico,/wiki/Puerto_Rico,18°13′N,66°30′W
+288,https://en.wikipedia.org/wiki/Bon_Jovi,Origin,"Sayreville, New Jersey","/wiki/Sayreville,_New_Jersey",40°27′45″N,74°19′30″W
+289,https://en.wikipedia.org/wiki/The_Killers,Origin,Las Vegas,/wiki/Las_Vegas,36°10′9″N,115°8′26″W
+290,https://en.wikipedia.org/wiki/Blink-182,Origin,"Poway, California","/wiki/Poway,_California",32°58′12″N,117°02′19″W
+291,https://en.wikipedia.org/wiki/Summer_Walker,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+292,https://en.wikipedia.org/wiki/Jhen%C3%A9_Aiko,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+293,https://en.wikipedia.org/wiki/Kehlani,Born,"Oakland, California","/wiki/Oakland,_California",37°48′16″N,122°16′15″W
+294,https://en.wikipedia.org/wiki/Clean_Bandit,Origin,Cambridge,/wiki/Cambridge,52°12′18″N,00°07′21″E
+295,https://en.wikipedia.org/wiki/David_Bowie,,,,,
+296,https://en.wikipedia.org/wiki/U2,,,,,
+297,https://en.wikipedia.org/wiki/Aventura_(band),Origin,The Bronx,/wiki/The_Bronx,40°50′14″N,73°53′10″W
+298,https://en.wikipedia.org/wiki/Foo_Fighters,Origin,Seattle,/wiki/Seattle,47°36′14″N,122°19′48″W
+299,https://en.wikipedia.org/wiki/The_1975,Origin,Wilmslow,/wiki/Wilmslow,53°19′30″N,2°14′20″W
+300,https://en.wikipedia.org/wiki/Mar%C3%ADa_Becerra,Born,Quilmes,/wiki/Quilmes,34°43′00″S,58°16′00″W
+301,https://en.wikipedia.org/wiki/Plan_B_(musician),Born,London,/wiki/London,51°30′26″N,0°7′39″W
+302,https://en.wikipedia.org/wiki/Steve_Lacy,Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
+303,https://en.wikipedia.org/wiki/De_la_Ghetto,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+304,https://en.wikipedia.org/wiki/Troye_Sivan,Born,Johannesburg,/wiki/Johannesburg,26°12′16″S,28°2′44″E
+305,https://en.wikipedia.org/wiki/Conan_Gray,Born,"Lemon Grove, California","/wiki/Lemon_Grove,_California",32°44′29″N,117°01′54″W
+306,https://en.wikipedia.org/wiki/Ludacris,Born,"Champaign, Illinois","/wiki/Champaign,_Illinois",40°06′59″N,88°14′37″W
+307,https://en.wikipedia.org/wiki/Burna_Boy,Born,Port Harcourt,/wiki/Port_Harcourt,4°49′27″N,7°2′1″E
+308,https://en.wikipedia.org/wiki/Danny_Ocean_(singer),Born,Caracas,/wiki/Caracas,10°30′22″N,66°54′52″W
+309,https://en.wikipedia.org/wiki/Meek_Mill,Born,Philadelphia,/wiki/Philadelphia,39°57′10″N,75°09′49″W
+310,https://en.wikipedia.org/wiki/My_Chemical_Romance,Origin,New Jersey,/wiki/New_Jersey,40°00′N,74°30′W
+311,https://en.wikipedia.org/wiki/Alessia_Cara,Born,Mississauga,/wiki/Mississauga,43°36′N,79°39′W
+312,https://en.wikipedia.org/wiki/Vishal%E2%80%93Shekhar,Origin,Mumbai,/wiki/Mumbai,19°04′34″N,72°52′39″E
+313,https://en.wikipedia.org/wiki/Paulo_Londra,Born,Córdoba,"/wiki/Córdoba,_Argentina",31°25′S,64°11′W
+314,,,,,,
+315,https://en.wikipedia.org/wiki/Yeat,Born,"Irvine, California","/wiki/Irvine,_California",33°40′10″N,117°49′23″W
+316,https://en.wikipedia.org/wiki/Matheus_%26_Kauan,Origin,Itapuranga,/wiki/Itapuranga,15°33′43″S,49°56′56″W
+317,https://en.wikipedia.org/wiki/Alok_(DJ),Born,Goiânia,/wiki/Goiânia,16°40′S,49°15′W
+318,https://en.wikipedia.org/wiki/Bring_Me_the_Horizon,Origin,Sheffield,/wiki/Sheffield,53°22′51″N,01°28′13″W
+319,https://en.wikipedia.org/wiki/Central_Cee,Born,Notting Hill,/wiki/Notting_Hill,51°30′35″N,0°12′15″W
+320,,,,,,
+321,https://en.wikipedia.org/wiki/Mac_DeMarco,Born,"Duncan, British Columbia","/wiki/Duncan,_British_Columbia",48°46′43″N,123°42′29″W
+322,https://en.wikipedia.org/wiki/Benson_Boone,Born,"Monroe, Washington","/wiki/Monroe,_Washington",47°51′28″N,121°59′18″W
+323,https://en.wikipedia.org/wiki/Dalex,Born,Philadelphia,/wiki/Philadelphia,39°57′10″N,75°09′49″W
+324,https://en.wikipedia.org/wiki/Nickelback,Origin,"Hanna, Alberta","/wiki/Hanna,_Alberta",51°38′18″N,111°56′31″W
+325,https://en.wikipedia.org/wiki/Marc_Anthony,,,,,
+326,https://en.wikipedia.org/wiki/Man%C3%A1,Origin,Guadalajara,/wiki/Guadalajara,20°40′36″N,103°20′51″W
+327,https://en.wikipedia.org/wiki/Led_Zeppelin,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+328,https://en.wikipedia.org/wiki/M%C3%A5neskin,Origin,Rome,/wiki/Rome,41°53′36″N,12°28′58″E
+329,https://en.wikipedia.org/wiki/Florida_Georgia_Line,Origin,"Nashville, Tennessee","/wiki/Nashville,_Tennessee",36°09′44″N,86°46′28″W
+330,https://en.wikipedia.org/wiki/Luis_Fonsi,Born,San Juan,"/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W
+331,https://en.wikipedia.org/wiki/Raye,Born,Tooting,/wiki/Tooting,51°25′41″N,0°09′54″W
+332,https://en.wikipedia.org/wiki/Net%C3%B3n_Vega,Born,"La Paz, Baja California Sur","/wiki/La_Paz,_Baja_California_Sur",24°08′32″N,110°18′39″W
+333,https://en.wikipedia.org/wiki/Gracie_Abrams,,,,,
+334,https://en.wikipedia.org/wiki/Timbaland,Born,"Norfolk, Virginia","/wiki/Norfolk,_Virginia",36°50′49″N,76°17′07″W
+335,https://en.wikipedia.org/wiki/Jeremih,Born,Chicago,/wiki/Chicago,41°52′55″N,87°37′40″W
+336,https://en.wikipedia.org/wiki/The_Lumineers,Origin,"Ramsey, New Jersey","/wiki/Ramsey,_New_Jersey",41°03′41″N,74°08′49″W
+337,https://en.wikipedia.org/wiki/%C3%93scar_Maydon,Born,Mexicali,/wiki/Mexicali,32°39′48″N,115°28′04″W
+338,https://en.wikipedia.org/wiki/Anderson_.Paak,Born,"Oxnard, California","/wiki/Oxnard,_California",34°11′29″N,119°10′57″W
+339,https://en.wikipedia.org/wiki/Chase_Atlantic,Origin,Cairns,/wiki/Cairns,16°55′S,145°47′E
+340,https://en.wikipedia.org/wiki/Juli%C3%B3n_%C3%81lvarez,Born,"La Concordia, Chiapas","/wiki/La_Concordia,_Chiapas",16°07′N,92°41′W
+341,https://en.wikipedia.org/wiki/Prince_Royce,,,,,
+342,,,,,,
+343,https://en.wikipedia.org/wiki/Sfera_Ebbasta,Born,Sesto San Giovanni,/wiki/Sesto_San_Giovanni,45°32′N,09°14′E
+344,https://en.wikipedia.org/wiki/Florence_and_the_Machine,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+345,https://en.wikipedia.org/wiki/YG_(rapper),Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
+346,https://en.wikipedia.org/wiki/Alejandro_Sanz,Born,Madrid,/wiki/Madrid,40°25′01″N,3°42′12″W
+347,https://en.wikipedia.org/wiki/Lil_Tjay,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+348,https://en.wikipedia.org/wiki/Giveon,Born,"Long Beach, California","/wiki/Long_Beach,_California",33°46′6″N,118°11′44″W
+349,https://en.wikipedia.org/wiki/Billy_Joel,Origin,"Hicksville, New York","/wiki/Hicksville,_New_York",40°45′48″N,73°31′24″W
+350,https://en.wikipedia.org/wiki/Luke_Bryan,Born,"Edison, Georgia","/wiki/Edison,_Georgia",31°33′39″N,84°44′17″W
+351,https://en.wikipedia.org/wiki/Muse_(band),Origin,Teignmouth,/wiki/Teignmouth,50°33′05″N,3°29′19″W
+352,https://en.wikipedia.org/wiki/Jonas_Blue,Born,Essex,/wiki/Essex,51°45′N,0°35′E
+353,https://en.wikipedia.org/wiki/Teddy_Swims,Born,"Conyers, Georgia","/wiki/Conyers,_Georgia",33°39′59″N,84°0′27″W
+354,https://en.wikipedia.org/wiki/Juanes,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+355,https://en.wikipedia.org/wiki/Jennifer_Lopez,,,,,
+356,https://en.wikipedia.org/wiki/Cartel_de_Santa,Origin,Santa Catarina,"/wiki/Santa_Catarina,_Nuevo_León",25°41′N,100°27′W
+357,https://en.wikipedia.org/wiki/T.I.,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+358,https://en.wikipedia.org/wiki/Gabito_Ballesteros,Born,Sonora,/wiki/Sonora,29°38′46″N,110°52′08″W
+359,https://en.wikipedia.org/wiki/El_Alfa,Born,Bajos de Haina,/wiki/Bajos_de_Haina,18°25′N,70°02′W
+360,https://en.wikipedia.org/wiki/Alka_Yagnik,Born,Kolkata,/wiki/Kolkata,22°34′03″N,88°22′12″E
+361,https://en.wikipedia.org/wiki/Blessd,Born,Itagüí,/wiki/Itagüí,6°10′N,75°37′W
+362,https://en.wikipedia.org/wiki/Natti_Natasha,Born,Santiago de los Caballeros,/wiki/Santiago_de_los_Caballeros,19°27′26″N,70°41′20″W
+363,https://en.wikipedia.org/wiki/Bruce_Springsteen,Born,"Long Branch, New Jersey","/wiki/Long_Branch,_New_Jersey",40°17′43″N,73°59′24″W
+364,https://en.wikipedia.org/wiki/Alfredo_Olivas,Born,Ciudad Obregón,/wiki/Ciudad_Obregón,27°29′38″N,109°56′20″W
+365,https://en.wikipedia.org/wiki/Jonas_Brothers,Origin,"Wyckoff, New Jersey","/wiki/Wyckoff,_New_Jersey",40°59′57″N,74°10′08″W
+366,https://en.wikipedia.org/wiki/Hans_Zimmer,Born,Frankfurt,/wiki/Frankfurt,50°06′38″N,08°40′56″E
+367,https://en.wikipedia.org/wiki/Julia_Michaels,Born,"Davenport, Iowa","/wiki/Davenport,_Iowa",41°33′25″N,90°36′14″W
+368,https://en.wikipedia.org/wiki/Deftones,Origin,"Sacramento, California","/wiki/Sacramento,_California",38°34′52″N,121°29′38″W
+369,https://en.wikipedia.org/wiki/Clairo,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+370,https://en.wikipedia.org/wiki/Whitney_Houston,Born,"Newark, New Jersey","/wiki/Newark,_New_Jersey",40°44′08″N,74°10′20″W
+371,https://en.wikipedia.org/wiki/Tove_Lo,Born,Helsingborg,/wiki/Helsingborg,56°03′N,12°43′E
+372,https://en.wikipedia.org/wiki/DJ_Luian,Born,Carolina,"/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
+373,https://en.wikipedia.org/wiki/Amy_Winehouse,Born,"Southgate, London","/wiki/Southgate,_London",51°37′54″N,0°07′35″W
+374,https://en.wikipedia.org/wiki/TV_Girl,Origin,San Diego,/wiki/San_Diego,32°42′54″N,117°09′45″W
+375,https://en.wikipedia.org/wiki/Tanishk_Bagchi,Born,Kolkata,/wiki/Kolkata,22°34′03″N,88°22′12″E
+376,https://en.wikipedia.org/wiki/Dave_Clark_(musician),Born,Tottenham,/wiki/Tottenham,51°35′51″N,00°04′05″W
+377,https://en.wikipedia.org/wiki/Avril_Lavigne,Born,"Belleville, Ontario","/wiki/Belleville,_Ontario",44°10′N,77°23′W
+378,https://en.wikipedia.org/wiki/Lost_Frequencies,Born,Brussels,/wiki/City_of_Brussels,50°50′48″N,04°21′09″E
+379,https://en.wikipedia.org/wiki/Kings_of_Leon,Origin,"Mount Juliet, Tennessee","/wiki/Mount_Juliet,_Tennessee",36°12′10″N,86°30′49″W
+380,https://en.wikipedia.org/wiki/Joan_Sebastian,Born,Juliantla,/wiki/Juliantla,18°19′N,99°52′W
+381,https://en.wikipedia.org/wiki/Alejandro_Fern%C3%A1ndez,Born,Guadalajara,/wiki/Guadalajara,20°40′36″N,103°20′51″W
+382,https://en.wikipedia.org/wiki/Glass_Animals,Origin,Oxford,/wiki/Oxford,51°45′7″N,1°15′28″W
+383,https://en.wikipedia.org/wiki/Sachin%E2%80%93Jigar,Origin,Mumbai,/wiki/Mumbai,19°04′34″N,72°52′39″E
+384,https://en.wikipedia.org/wiki/Fetty_Wap,Born,"Paterson, New Jersey","/wiki/Paterson,_New_Jersey",40°55′0″N,74°10′20″W
+385,https://en.wikipedia.org/wiki/Nav_(rapper),Born,Toronto,/wiki/Toronto,43°39′09″N,79°22′54″W
+386,https://en.wikipedia.org/wiki/Jack_Johnson_(musician),Born,North Shore,/wiki/North_Shore_(Oahu),21°37′11″N,158°05′08″W
+387,https://en.wikipedia.org/wiki/Seventeen_(South_Korean_band),Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+388,https://en.wikipedia.org/wiki/The_Script,Origin,Dublin,/wiki/Dublin,53°21′00″N,06°15′37″W
+389,https://en.wikipedia.org/wiki/Tini_(singer),Born,Buenos Aires,/wiki/Buenos_Aires,34°36′14″S,58°22′53″W
+390,https://en.wikipedia.org/wiki/Backstreet_Boys,Origin,"Orlando, Florida","/wiki/Orlando,_Florida",28°32′32″N,81°22′45″W
+391,https://en.wikipedia.org/wiki/Jimin,Born,Busan,/wiki/Busan,35°10′48″N,129°04′30″E
+392,https://en.wikipedia.org/wiki/Anuel_AA,Born,"Carolina, Puerto Rico","/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
+393,https://en.wikipedia.org/wiki/NLE_Choppa,Born,"Memphis, Tennessee","/wiki/Memphis,_Tennessee",35°8′46″N,90°3′7″W
+394,https://en.wikipedia.org/wiki/Gims,Born,Kinshasa,/wiki/Kinshasa,04°19′19″S,15°18′43″E
+395,https://en.wikipedia.org/wiki/Calibre_50,Origin,Mazatlán,/wiki/Mazatlán,23°13′N,106°25′W
+396,https://en.wikipedia.org/wiki/Chappell_Roan,Born,"Willard, Missouri","/wiki/Willard,_Missouri",37°17′40″N,93°25′24″W
+397,https://en.wikipedia.org/wiki/Stevie_Wonder,Born,"Saginaw, Michigan","/wiki/Saginaw,_Michigan",43°25′12″N,83°57′00″W
+398,https://en.wikipedia.org/wiki/Juicy_J,Born,"Memphis, Tennessee","/wiki/Memphis,_Tennessee",35°8′46″N,90°3′7″W
+399,https://en.wikipedia.org/wiki/Mark_Ronson,Born,London,/wiki/London,51°30′26″N,0°7′39″W
+400,https://en.wikipedia.org/wiki/Kelly_Clarkson,Born,"Fort Worth, Texas","/wiki/Fort_Worth,_Texas",32°45′23″N,97°19′57″W
+401,https://en.wikipedia.org/wiki/The_Offspring,Origin,"Garden Grove, California","/wiki/Garden_Grove,_California",33°46′44″N,117°57′37″W
+402,https://en.wikipedia.org/wiki/Bonez_MC,Born,Hamburg,/wiki/Hamburg,53°33′N,10°00′E
+403,https://en.wikipedia.org/wiki/Corinna_Harfouch,Born,Suhl,/wiki/Suhl,50°36′38″N,10°41′35″E
+404,https://en.wikipedia.org/wiki/Milo_J,Born,"Morón, Buenos Aires","/wiki/Morón,_Buenos_Aires",34°39′S,58°37′W
+405,https://en.wikipedia.org/wiki/Jay_Wheeler,Born,"Salinas, Puerto Rico","/wiki/Salinas,_Puerto_Rico",17°58′37″N,66°17′53″W
+406,https://en.wikipedia.org/wiki/Felix_Jaehn,Born,Hamburg,/wiki/Hamburg,53°33′N,10°00′E
+407,https://en.wikipedia.org/wiki/Niall_Horan,Born,Mullingar,/wiki/Mullingar,53°31′21″N,7°20′16″W
+408,https://en.wikipedia.org/wiki/6ix9ine,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
+409,https://en.wikipedia.org/wiki/Nate_Dogg,Born,"Clarksdale, Mississippi","/wiki/Clarksdale,_Mississippi",34°12′N,90°34′W
+410,https://en.wikipedia.org/wiki/Noriel,Born,Hato Rey,/wiki/Hato_Rey,18°25′25″N,66°03′27″W
+411,https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez,Born,Guadalajara,/wiki/Guadalajara,20°40′36″N,103°20′51″W
+412,https://en.wikipedia.org/wiki/Three_Days_Grace,Origin,"Norwood, Ontario",/wiki/Asphodel–Norwood,44°21′11″N,78°01′06″W
+413,https://en.wikipedia.org/wiki/Aerosmith,Origin,Boston,/wiki/Boston,42°21′37″N,71°3′28″W
+414,https://en.wikipedia.org/wiki/Bee_Gees,,,,,
+415,https://en.wikipedia.org/wiki/Udit_Narayan,Born,Supaul district,/wiki/Supaul_district,25°55′48″N,86°15′00″E
+416,https://en.wikipedia.org/wiki/Piso_21,Origin,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+417,https://en.wikipedia.org/wiki/Rod_Wave,Born,"St. Petersburg, Florida","/wiki/St._Petersburg,_Florida",27°49′20″N,82°40′14″W
+418,https://en.wikipedia.org/wiki/Vance_Joy,Born,Melbourne,/wiki/Melbourne,37°48′51″S,144°57′47″E
+419,https://en.wikipedia.org/wiki/Bon_Iver,Origin,"Eau Claire, Wisconsin","/wiki/Eau_Claire,_Wisconsin",44°49′N,91°30′W
+420,https://en.wikipedia.org/wiki/Eslab%C3%B3n_Armado,Origin,"Patterson, California","/wiki/Patterson,_California",37°28′23″N,121°7′58″W
+421,https://en.wikipedia.org/wiki/Jennie_(singer),Born,Seongnam,/wiki/Seongnam,37°26′N,127°9′E
+422,https://en.wikipedia.org/wiki/Russ_(rapper),Born,"Secaucus, New Jersey","/wiki/Secaucus,_New_Jersey",40°46′55″N,74°04′04″W
+423,https://en.wikipedia.org/wiki/Rae_Sremmurd,Origin,"Tupelo, Mississippi","/wiki/Tupelo,_Mississippi",34°15′35″N,88°43′33″W
+424,https://en.wikipedia.org/wiki/Jess_Glynne,Born,Hampstead,/wiki/Hampstead,51°33′15″N,0°10′28″W
+425,https://en.wikipedia.org/wiki/The_Smiths,Origin,Manchester,/wiki/Manchester,53°28′46″N,2°14′43″W
+426,https://en.wikipedia.org/wiki/Eagles_(band),Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+427,https://en.wikipedia.org/wiki/The_Police,,,,,
+428,https://en.wikipedia.org/wiki/Phil_Collins,,,,,
+429,https://en.wikipedia.org/wiki/The_Strokes,Origin,"New York City, New York",/wiki/New_York_City,40°42′46″N,74°00′22″W
+430,https://en.wikipedia.org/wiki/Atif_Aslam,Born,Wazirabad,/wiki/Wazirabad,32°26′7″N,74°6′51″E
+431,https://en.wikipedia.org/wiki/Ovy_on_the_Drums,Born,Medellín,/wiki/Medellín,6°13′51″N,75°35′26″W
+432,https://en.wikipedia.org/wiki/Olivia_Dean,Born,Tottenham,/wiki/Tottenham,51°35′51″N,00°04′05″W
+433,https://en.wikipedia.org/wiki/Dire_Straits,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+434,https://en.wikipedia.org/wiki/NewJeans,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+435,https://en.wikipedia.org/wiki/Avenged_Sevenfold,Origin,"Huntington Beach, California","/wiki/Huntington_Beach,_California",33°41′34″N,118°0′1″W
+436,https://en.wikipedia.org/wiki/Ricardo_Arjona,Born,Jocotenango,/wiki/Jocotenango,14°34′55″N,90°44′37″W
+437,https://en.wikipedia.org/wiki/Los_%C3%81ngeles_Azules,Origin,Iztapalapa,/wiki/Iztapalapa,19°21′30″N,99°05′35″W
+438,https://en.wikipedia.org/wiki/Rex_Orange_County,Origin,Grayshott,/wiki/Grayshott,51°06′37″N,0°45′16″W
+439,https://en.wikipedia.org/wiki/Schoolboy_Q,Born,Wiesbaden,/wiki/Wiesbaden,50°04′57″N,08°14′24″E
+440,https://en.wikipedia.org/wiki/6lack,Born,Baltimore,/wiki/Baltimore,39°17′22″N,76°36′55″W
+441,https://en.wikipedia.org/wiki/Disclosure_(band),Origin,Reigate,/wiki/Reigate,51°14′13″N,0°12′22″W
+442,https://en.wikipedia.org/wiki/Brytiago,Born,"Carolina, Puerto Rico","/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
+443,https://en.wikipedia.org/wiki/Alesso,Born,Stockholm,/wiki/Stockholm,59°19′46″N,18°4′7″E
+444,https://en.wikipedia.org/wiki/RAF_Camora,Born,Vevey,/wiki/Vevey,46°28′N,6°51′E
+445,https://en.wikipedia.org/wiki/Nelly,Born,"Austin, Texas","/wiki/Austin,_Texas",30°16′02″N,97°44′35″W
+446,https://en.wikipedia.org/wiki/Mumford_%26_Sons,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
+447,https://en.wikipedia.org/wiki/Rishi_Kumaar,,,,,
+448,https://en.wikipedia.org/wiki/Pearl_Jam,Origin,Seattle,/wiki/Seattle,47°36′14″N,122°19′48″W
+449,,,,,,
+450,https://en.wikipedia.org/wiki/Ryan_Castro,Born,"Bello, Antioquia","/wiki/Bello,_Antioquia",6°20′N,75°34′W
+451,https://en.wikipedia.org/wiki/Nelly_Furtado,Born,"Victoria, British Columbia","/wiki/Victoria,_British_Columbia",48°25′42″N,123°21′53″W
+452,https://en.wikipedia.org/wiki/Wesley_Safad%C3%A3o,Born,Fortaleza,/wiki/Fortaleza,03°43′39″S,38°31′39″W
+453,https://en.wikipedia.org/wiki/Disturbed,Origin,"Chicago, Illinois","/wiki/Chicago,_Illinois",41°52′55″N,87°37′40″W
+454,https://en.wikipedia.org/wiki/H.E.R.,Born,"Vallejo, California","/wiki/Vallejo,_California",38°6′47″N,122°14′9″W
+455,https://en.wikipedia.org/wiki/Rita_Ora,Born,Pristina,/wiki/Pristina,42°40′0″N,21°10′0″E
+456,https://en.wikipedia.org/wiki/Kevin_Gates,Origin,"Baton Rouge, Louisiana","/wiki/Baton_Rouge,_Louisiana",30°26′51″N,91°10′43″W
+457,https://en.wikipedia.org/wiki/Beabadoobee,Born,Iloilo City,/wiki/Iloilo_City,10°42′N,122°34′E
+458,https://en.wikipedia.org/wiki/Karan_Aujla,Born,Ludhiana district,/wiki/Ludhiana_district,30°53′N,75°51′E
+459,https://en.wikipedia.org/wiki/Celine_Dion,Born,"Charlemagne, Quebec","/wiki/Charlemagne,_Quebec",45°43′N,73°29′W
+460,https://en.wikipedia.org/wiki/Bryan_Adams,Born,"Kingston, Ontario","/wiki/Kingston,_Ontario",44°13′50″N,76°28′52″W
+461,https://en.wikipedia.org/wiki/Enhypen,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+462,https://en.wikipedia.org/wiki/Dominic_Fike,Born,"Naples, Florida","/wiki/Naples,_Florida",26°08′10″N,81°47′40″W
+463,https://en.wikipedia.org/wiki/Ana_Castela,Born,Amambai,/wiki/Amambai,23°06′14″S,55°13′33″W
+464,https://en.wikipedia.org/wiki/LANY,Origin,Nashville,/wiki/Nashville,36°09′44″N,86°46′28″W
+465,https://en.wikipedia.org/wiki/Johnny_Cash,Born,"Kingsland, Arkansas","/wiki/Kingsland,_Arkansas",33°52′12″N,92°16′45″W
+466,https://en.wikipedia.org/wiki/B.o.B,Born,"Winston-Salem, North Carolina","/wiki/Winston-Salem,_North_Carolina",36°06′10″N,80°15′39″W
+467,https://en.wikipedia.org/wiki/Jason_Aldean,Born,"Macon, Georgia","/wiki/Macon,_Georgia",32°50′5″N,83°39′6″W
+468,https://en.wikipedia.org/wiki/Luan_Santana,Born,Campo Grande,/wiki/Campo_Grande,20°29′02″S,54°36′54″W
+469,https://en.wikipedia.org/wiki/Khea,Born,"Virreyes, Buenos Aires","/wiki/Virreyes,_Buenos_Aires",34°27′S,58°32′W
+470,https://en.wikipedia.org/wiki/Maiara_%26_Maraisa,Origin,São José dos Quatro Marcos,/wiki/São_José_dos_Quatro_Marcos,15°37′15″S,58°10′33″W
+471,,,,,,
+472,https://en.wikipedia.org/wiki/Tiago_PZK,Born,Monte Grande,/wiki/Monte_Grande,34°49′37.9″S,58°27′43.3″W
+473,https://en.wikipedia.org/wiki/Tom_Odell,Born,Chichester,/wiki/Chichester,50°50′11″N,0°46′45″W
+474,https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis,Origin,"Seattle, Washington",/wiki/Seattle,47°36′14″N,122°19′48″W
+475,https://en.wikipedia.org/wiki/Thomas_Rhett,Born,"Valdosta, Georgia","/wiki/Valdosta,_Georgia",30°50′48″N,83°16′59″W
+476,https://en.wikipedia.org/wiki/M%C3%98,Born,Ubberud,/wiki/Ubberud,55°23′49″N,10°15′21″E
+477,https://en.wikipedia.org/wiki/Five_Finger_Death_Punch,Origin,Las Vegas,/wiki/Las_Vegas,36°10′9″N,115°8′26″W
+478,https://en.wikipedia.org/wiki/Kane_Brown,Born,"Chattanooga, Tennessee","/wiki/Chattanooga,_Tennessee",35°2′45″N,85°18′34″W
+479,https://en.wikipedia.org/wiki/Laufey_(singer),Born,Reykjavík,/wiki/Reykjavík,64°08′45″N,21°56′33″W
+480,https://en.wikipedia.org/wiki/Menos_%C3%89_Mais,Origin,Gama,"/wiki/Gama,_Federal_District",16°01′10″S,48°04′01″W
+481,https://en.wikipedia.org/wiki/Nicki_Nicole,Born,Rosario,/wiki/Rosario,32°57′27″S,60°38′22″W
+482,https://en.wikipedia.org/wiki/Moneybagg_Yo,Born,"Memphis, Tennessee","/wiki/Memphis,_Tennessee",35°8′46″N,90°3′7″W
+483,https://en.wikipedia.org/wiki/Magenta_(Welsh_band),Origin,Wales,/wiki/Wales,52°18′N,3°48′W
+484,https://en.wikipedia.org/wiki/Ryan_Lewis,Born,"Spokane, Washington","/wiki/Spokane,_Washington",47°39′32″N,117°25′30″W
+485,https://en.wikipedia.org/wiki/Morad_(rapper),Born,L'Hospitalet de Llobregat,/wiki/L'Hospitalet_de_Llobregat,41°21′35″N,2°6′00″E
+486,https://en.wikipedia.org/wiki/Calum_Scott,Born,Beverley,/wiki/Beverley,53°50′37″N,0°25′48″W
+487,https://en.wikipedia.org/wiki/Tomorrow_X_Together,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
+488,https://en.wikipedia.org/wiki/Grupo_Marca_Registrada,Origin,Culiacán,/wiki/Culiacán,24°48′25″N,107°23′38″W
+489,https://en.wikipedia.org/wiki/Benny_Blanco,Born,"Reston, Virginia","/wiki/Reston,_Virginia",38°57′32″N,77°21′31″W
+490,https://en.wikipedia.org/wiki/JID,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W
+491,https://en.wikipedia.org/wiki/YNW_Melly,Origin,"Gifford, Florida","/wiki/Gifford,_Florida",27°40′32″N,80°25′31″W
+493,https://en.wikipedia.org/wiki/Los_Temerarios,Origin,"Fresnillo, Zacatecas","/wiki/Fresnillo,_Zacatecas",23°10′30″N,102°52′03″W
+492,https://en.wikipedia.org/wiki/Juan_Gabriel,Born,Parácuaro,/wiki/Parácuaro,19°08′48″N,102°13′10″W
+494,https://en.wikipedia.org/wiki/Jason_Mraz,Born,"Mechanicsville, Virginia","/wiki/Mechanicsville,_Virginia",37°36′14″N,77°22′20″W
+495,https://en.wikipedia.org/wiki/The_Cure,Origin,Crawley,/wiki/Crawley,51°6′33″N,0°11′14″W
+496,https://en.wikipedia.org/wiki/The_Mar%C3%ADas,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
+497,https://en.wikipedia.org/wiki/Limp_Bizkit,Origin,"Jacksonville, Florida","/wiki/Jacksonville,_Florida",30°19′34″N,81°39′29″W
+498,https://en.wikipedia.org/wiki/Korn,Origin,"Bakersfield, California","/wiki/Bakersfield,_California",35°22′24″N,119°01′08″W
+499,https://en.wikipedia.org/wiki/Omar_Courtz,Born,Carolina,"/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W
