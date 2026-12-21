@@ -15,6 +15,7 @@ Artist ID,Artist Name,Page Title,Name Found
 13,Kendrick Lamar,Kendrick Lamar,True
 14,Post Malone,Post Malone,True
 15,J Balvin,J Balvin,True
+16,Future,Future (rapper),True
 17,BTS,BTS,True
 18,Ozuna,Ozuna,True
 19,Coldplay,Coldplay,True
@@ -103,7 +104,6 @@ Artist ID,Artist Name,Page Title,Name Found
 104,Don Toliver,Don Toliver,True
 105,Zach Bryan,Zach Bryan,True
 106,Kygo,Kygo,True
-107,Sech,Sech (singer),True
 108,The Neighbourhood,The Neighbourhood,True
 109,Quavo,Quavo,True
 110,Henrique & Juliano,Henrique & Juliano,True
@@ -214,7 +214,6 @@ Artist ID,Artist Name,Page Title,Name Found
 216,Wisin,Wisin,True
 217,Major Lazer,Major Lazer,True
 218,John Mayer,John Mayer,True
-219,Miguel,Roberto Miguel,True
 220,Lil Nas X,Lil Nas X,True
 221,System Of A Down,System of a Down,True
 222,Logic,Logic (rapper),True
@@ -268,7 +267,6 @@ Artist ID,Artist Name,Page Title,Name Found
 271,Skrillex,Skrillex,True
 272,DJ Khaled,DJ Khaled,True
 273,Wizkid,Wizkid,True
-274,Oasis,Oasis (band),True
 275,Christina Aguilera,Christina Aguilera,True
 276,Slipknot,Slipknot (band),True
 277,Irshad Kamil,Irshad Kamil,True

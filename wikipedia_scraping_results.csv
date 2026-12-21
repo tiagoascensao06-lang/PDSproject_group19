@@ -21,7 +21,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude,F
 19,https://en.wikipedia.org/wiki/Coldplay,Origin,"London, England",/wiki/London,51°30′26″N,0°7′39″W,Place search
 20,https://en.wikipedia.org/wiki/Juice_Wrld,Born,Chicago,/wiki/Chicago,41°52′55″N,87°37′40″W,Infobox link
 21,https://en.wikipedia.org/wiki/Chris_Brown,Born,"Tappahannock, Virginia","/wiki/Tappahannock,_Virginia",37°55′20″N,76°51′47″W,Infobox link
-22,,,,,,,
+22,https://en.wikipedia.org/wiki/Nicki_Minaj,Born,Port of Spain,/wiki/Port_of_Spain,10°40′N,61°31′W,Infobox link
 23,https://en.wikipedia.org/wiki/Lana_Del_Rey,Born,Manhattan,"/wiki/Manhattan,_New_York",40°42′46″N,74°00′21″W,Infobox link
 24,https://en.wikipedia.org/wiki/David_Guetta,Born,Paris,/wiki/Paris,48°51′24″N,2°21′08″E,Infobox link
 25,https://en.wikipedia.org/wiki/Dua_Lipa,Born,London,/wiki/London,51°30′26″N,0°7′39″W,Infobox link
@@ -212,7 +212,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude,F
 210,https://en.wikipedia.org/wiki/MGK,Born,Houston,/wiki/Houston,29°45′24″N,95°21′55″W,Infobox link
 211,https://en.wikipedia.org/wiki/Wisin_%26_Yandel,Origin,"Cayey, Puerto Rico","/wiki/Cayey,_Puerto_Rico",18°06′42″N,66°09′57″W,Infobox link
 212,https://en.wikipedia.org/wiki/Dr._Dre,Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W,Infobox link
-213,https://en.wikipedia.org/wiki/Mora_(singer),Born,"San Juan, Puerto Rico","/wiki/San_Juan,_Puerto_Rico",18°24′23″N,66°3′50″W,Infobox link
+213,https://es.wikipedia.org/wiki/Mora_(cantante),Nacimiento,Bayamón,"/wiki/Bayam%C3%B3n,_Puerto_Rico",18°22′48″N,66°09′48″W,Other-language page
 214,https://en.wikipedia.org/wiki/Cigarettes_After_Sex,Origin,"El Paso, Texas","/wiki/El_Paso,_Texas",31°45′33″N,106°29′19″W,Infobox link
 215,https://en.wikipedia.org/wiki/Donald_Glover,Born,Edwards Air Force Base,/wiki/Edwards_Air_Force_Base,34°54′20″N,117°53′01″W,Infobox link
 216,https://en.wikipedia.org/wiki/Wisin,Born,Cayey,"/wiki/Cayey,_Puerto_Rico",18°06′42″N,66°09′57″W,Infobox link
@@ -448,7 +448,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude,F
 446,https://en.wikipedia.org/wiki/Mumford_%26_Sons,Origin,London,/wiki/London,51°30′26″N,0°7′39″W,Infobox link
 447,https://en.wikipedia.org/wiki/Kumaar,,,,,,
 448,https://en.wikipedia.org/wiki/Pearl_Jam,Origin,Seattle,/wiki/Seattle,47°36′14″N,122°19′48″W,Infobox link
-449,,,,,,,
+449,https://es.wikipedia.org/wiki/Zion_(cantante),Nacimiento,Carolina,"/wiki/Carolina,_Puerto_Rico",18°24′22″N,65°58′2″W,Other-language page
 450,https://en.wikipedia.org/wiki/Ryan_Castro,Born,"Bello, Antioquia","/wiki/Bello,_Antioquia",6°20′N,75°34′W,Infobox link
 451,https://en.wikipedia.org/wiki/Nelly_Furtado,Born,"Victoria, British Columbia","/wiki/Victoria,_British_Columbia",48°25′42″N,123°21′53″W,Infobox link
 452,https://en.wikipedia.org/wiki/Wesley_Safad%C3%A3o,Born,Fortaleza,/wiki/Fortaleza,03°43′39″S,38°31′39″W,Infobox link
@@ -491,8 +491,8 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude,F
 489,https://en.wikipedia.org/wiki/Benny_Blanco,Born,"Reston, Virginia","/wiki/Reston,_Virginia",38°57′32″N,77°21′31″W,Infobox link
 490,https://en.wikipedia.org/wiki/JID,Born,Atlanta,/wiki/Atlanta,33°44′56″N,84°23′24″W,Infobox link
 491,https://en.wikipedia.org/wiki/YNW_Melly,Origin,"Gifford, Florida","/wiki/Gifford,_Florida",27°40′32″N,80°25′31″W,Infobox link
-492,https://en.wikipedia.org/wiki/Juan_Gabriel,Born,Parácuaro,/wiki/Parácuaro,19°08′48″N,102°13′10″W,Infobox link
 493,https://en.wikipedia.org/wiki/Los_Temerarios,Origin,"Fresnillo, Zacatecas","/wiki/Fresnillo,_Zacatecas",23°10′30″N,102°52′03″W,Infobox link
+492,https://en.wikipedia.org/wiki/Juan_Gabriel,Born,Parácuaro,/wiki/Parácuaro,19°08′48″N,102°13′10″W,Infobox link
 494,https://en.wikipedia.org/wiki/Jason_Mraz,Born,"Mechanicsville, Virginia","/wiki/Mechanicsville,_Virginia",37°36′14″N,77°22′20″W,Infobox link
 495,https://en.wikipedia.org/wiki/The_Cure,Origin,Crawley,/wiki/Crawley,51°6′33″N,0°11′14″W,Infobox link
 496,https://en.wikipedia.org/wiki/The_Mar%C3%ADas,Origin,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W,Infobox link

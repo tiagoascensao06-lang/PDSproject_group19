@@ -106,7 +106,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude
 104,https://en.wikipedia.org/wiki/Don_Toliver,Born,Houston,/wiki/Houston,29°45′24″N,95°21′55″W
 105,https://en.wikipedia.org/wiki/Zach_Bryan,Born,Yokosuka,/wiki/Yokosuka,35°16′53.4″N,139°40′19.5″E
 106,https://en.wikipedia.org/wiki/Kygo,Born,Singapore,/wiki/Singapore,1°17′N,103°50′E
-107,https://en.wikipedia.org/wiki/Sech_(singer),Born,Río Abajo,/wiki/Río_Abajo,9°01′10″N,79°30′05″W
+107,,,,,,
 108,https://en.wikipedia.org/wiki/The_Neighbourhood,Origin,"Newbury Park, California","/wiki/Newbury_Park,_California",34°11′03″N,118°54′35″W
 109,https://en.wikipedia.org/wiki/Quavo,Born,"Athens, Georgia","/wiki/Athens,_Georgia",33°57′N,83°23′W
 110,https://en.wikipedia.org/wiki/Henrique_%26_Juliano,Origin,Palmeirópolis,/wiki/Palmeirópolis,13°04′S,48°22′W
@@ -234,7 +234,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude
 232,https://en.wikipedia.org/wiki/Twice,Origin,Seoul,/wiki/Seoul,37°33′36″N,126°59′24″E
 233,https://en.wikipedia.org/wiki/%C3%91engo_Flow,Born,"Río Piedras, Puerto Rico","/wiki/Río_Piedras,_Puerto_Rico",18°23′44″N,66°02′45″W
 234,https://en.wikipedia.org/wiki/Ava_Max,Born,Milwaukee,/wiki/Milwaukee,43°03′N,87°57′W
-235,,,,,,
+235,https://en.wikipedia.org/wiki/Zayn_Malik,Born,Bradford,/wiki/Bradford,53°47′40″N,1°45′7″W
 236,https://en.wikipedia.org/wiki/Michael_Bubl%C3%A9,Born,Burnaby,/wiki/Burnaby,49°16′N,122°58′W
 237,https://en.wikipedia.org/wiki/Macklemore,Born,Seattle,/wiki/Seattle,47°36′14″N,122°19′48″W
 238,https://en.wikipedia.org/wiki/Anne-Marie,Born,East Tilbury,/wiki/East_Tilbury,51°27′57″N,0°25′46″E
@@ -273,7 +273,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude
 271,https://en.wikipedia.org/wiki/Skrillex,Born,Los Angeles,/wiki/Los_Angeles,34°03′N,118°15′W
 272,https://en.wikipedia.org/wiki/DJ_Khaled,Born,New Orleans,/wiki/New_Orleans,29°58′34″N,90°04′42″W
 273,https://en.wikipedia.org/wiki/Wizkid,Born,Ojuelegba,/wiki/Ojuelegba,6°30′33.372″N,3°22′0.66″E
-274,https://en.wikipedia.org/wiki/Oasis_(band),Origin,Manchester,/wiki/Manchester,53°28′46″N,2°14′43″W
+274,,,,,,
 275,https://en.wikipedia.org/wiki/Christina_Aguilera,Born,New York City,/wiki/New_York_City,40°42′46″N,74°00′22″W
 276,https://en.wikipedia.org/wiki/Slipknot_(band),Origin,"Des Moines, Iowa","/wiki/Des_Moines,_Iowa",41°35′27″N,93°37′15″W
 277,https://en.wikipedia.org/wiki/Irshad_Kamil,Born,Malerkotla,/wiki/Malerkotla,30°31′00″N,75°53′00″E
@@ -341,7 +341,7 @@ Artist ID,Wikipedia URL,Source Field,Location,Location Page,Latitude,Longitude
 339,https://en.wikipedia.org/wiki/Chase_Atlantic,Origin,Cairns,/wiki/Cairns,16°55′S,145°47′E
 340,https://en.wikipedia.org/wiki/Juli%C3%B3n_%C3%81lvarez,Born,"La Concordia, Chiapas","/wiki/La_Concordia,_Chiapas",16°07′N,92°41′W
 341,https://en.wikipedia.org/wiki/Prince_Royce,,,,,
-342,,,,,,
+342,https://en.wikipedia.org/wiki/Bastille_(band),Origin,London,/wiki/London,51°30′26″N,0°7′39″W
 343,https://en.wikipedia.org/wiki/Sfera_Ebbasta,Born,Sesto San Giovanni,/wiki/Sesto_San_Giovanni,45°32′N,09°14′E
 344,https://en.wikipedia.org/wiki/Florence_and_the_Machine,Origin,London,/wiki/London,51°30′26″N,0°7′39″W
 345,https://en.wikipedia.org/wiki/YG_(rapper),Born,"Compton, California","/wiki/Compton,_California",33°53′48″N,118°13′30″W
